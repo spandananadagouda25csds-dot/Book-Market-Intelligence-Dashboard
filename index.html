@@ -1,1 +1,205 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Market Intelligence Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6fb;color:#19233a}
+header{background:linear-gradient(120deg,#17264f,#405ed0);color:white;padding:30px 6%}
+header h1{margin:8px 0;font-size:30px}
+header p{color:#dce4ff;margin:0}
+main{max-width:1200px;margin:25px auto;padding:0 18px}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+button{border:0;padding:11px 18px;border-radius:8px;background:white;color:#24345c;cursor:pointer;font-weight:bold}
+button.active{background:#3759d7;color:white}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+.card,.panel{background:white;border:1px solid #e6eaf2;border-radius:13px;padding:18px;box-shadow:0 4px 14px #26365b0a}
+.card small{color:#718099}.card h2{font-size:27px;margin:8px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.chart{height:270px}
+.section{display:none}.section.active{display:block}
+input,select{padding:11px;border:1px solid #dce2ed;border-radius:8px;margin:8px 8px 12px 0;max-width:100%}
+.tablebox{overflow:auto;background:white;border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:650px}
+th,td{padding:12px;text-align:left;border-bottom:1px solid #edf0f5;font-size:13px}
+th{background:#f5f7fc;color:#56647c}
+.tag{padding:4px 9px;border-radius:20px;font-size:11px;font-weight:bold}
+.positive{background:#e2f7ed;color:#137b58}
+.negative{background:#ffeaed;color:#b83d50}
+.neutral{background:#edf0f5;color:#5c687b}
+.status{padding:14px;background:#fff;border-radius:10px;margin:12px 0;color:#536078}
+footer{text-align:center;color:#77839a;padding:25px;font-size:12px}
+@media(max-width:750px){.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<div>DATA SCIENCE · MARKET ANALYTICS</div>
+<h1>Book Market Intelligence</h1>
+<p>Explore book listings, pricing, ratings and customer review sentiment.</p>
+</header>
+<main>
+<nav>
+<button class="active" data-tab="overview">Overview</button>
+<button data-tab="books">Book Analysis</button>
+<button data-tab="reviews">Review Sentiment</button>
+<button data-tab="comparison">Model Comparison</button>
+</nav>
+
+<div id="status" class="status">Loading project datasets...</div>
+
+<section id="overview" class="section active">
+<div class="cards" id="overviewCards"></div>
+<div class="grid">
+<div class="panel"><h3>Books by category</h3><div class="chart"><canvas id="categoryChart"></canvas></div></div>
+<div class="panel"><h3>Customer sentiment</h3><div class="chart"><canvas id="sentimentChart"></canvas></div></div>
+</div>
+<div class="panel">
+<h3>Project Overview</h3>
+<p>This dashboard combines a scraped book catalogue with customer review data. It presents book market patterns, price and rating distributions, and customer sentiment analysis.</p>
+<p><b>Analysis methods:</b> data cleaning, TF-IDF, Logistic Regression and sentiment comparison.</p>
+</div>
+</section>
+
+<section id="books" class="section">
+<div class="cards" id="bookCards"></div>
+<div class="grid">
+<div class="panel"><h3>Book rating distribution</h3><div class="chart"><canvas id="ratingChart"></canvas></div></div>
+<div class="panel"><h3>Average price by category</h3><div class="chart"><canvas id="priceChart"></canvas></div></div>
+</div>
+<div class="panel">
+<h3>Book Catalogue</h3>
+<input id="bookSearch" placeholder="Search title or category">
+<select id="ratingFilter">
+<option value="">All ratings</option>
+<option value="1">1 star</option><option value="2">2 stars</option>
+<option value="3">3 stars</option><option value="4">4 stars</option>
+<option value="5">5 stars</option>
+</select>
+<div class="tablebox"><table>
+<thead><tr><th>Book</th><th>Category</th><th>Price</th><th>Rating</th><th>Availability</th></tr></thead>
+<tbody id="bookRows"></tbody>
+</table></div>
+<p id="bookCount"></p>
+</div>
+</section>
+
+<section id="reviews" class="section">
+<div class="cards" id="reviewCards"></div>
+<div class="grid">
+<div class="panel"><h3>Sentiment distribution</h3><div class="chart"><canvas id="reviewChart"></canvas></div></div>
+<div class="panel"><h3>Reviews by category</h3><div class="chart"><canvas id="reviewCategoryChart"></canvas></div></div>
+</div>
+<div class="panel">
+<h3>Customer Reviews</h3>
+<input id="reviewSearch" placeholder="Search review text">
+<select id="sentimentFilter">
+<option value="">All sentiments</option>
+<option value="positive">Positive</option>
+<option value="negative">Negative</option>
+</select>
+<div class="tablebox"><table>
+<thead><tr><th>Review ID</th><th>Category</th><th>Review</th><th>Sentiment</th></tr></thead>
+<tbody id="reviewRows"></tbody>
+</table></div>
+<p id="reviewCount"></p>
+</div>
+</section>
+
+<section id="comparison" class="section">
+<div class="panel">
+<h3>Classifier vs Local Mock Sentiment Function</h3>
+<p>Comparison of the five sample reviews used in Checkpoint 4.</p>
+<div class="tablebox"><table>
+<thead><tr><th>Review</th><th>True Meaning</th><th>Classifier</th><th>Mock Function</th></tr></thead>
+<tbody id="comparisonRows"></tbody>
+</table></div>
+<p><b>Methodology note:</b> The mock function is locally created and rule-based. It is not a real Large Language Model (LLM).</p>
+</div>
+</section>
+</main>
+<footer>Book Market Intelligence · Student Data Science Project</footer>
+
+<script>
+let books=[],reviews=[],comparison=[];
+const $=id=>document.getElementById(id);
+const clean=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=v=>Number(v)||0;
+const avg=(a,fn)=>a.length?a.reduce((s,x)=>s+num(fn(x)),0)/a.length:0;
+const counts=(a,key)=>a.reduce((o,x)=>{let k=x[key]||"Unknown";o[k]=(o[k]||0)+1;return o},{});
+const money=v=>"£"+num(v).toFixed(2);
+function card(label,value){return `<div class="card"><small>${label}</small><h2>${value}</h2></div>`}
+function makeChart(id,type,labels,values,label){
+new Chart($(id),{type,data:{labels,datasets:[{label,data:values,
+backgroundColor:["#4263d8","#20a47a","#d85a68","#e4a13a","#8767c9","#5aa6c8"],
+borderRadius:5}]},options:{responsive:true,maintainAspectRatio:false}});
+}
+function render(){
+const bc=counts(books,"category"),sc=counts(reviews,"sentiment"),rc=counts(books,"rating");
+$("overviewCards").innerHTML=[
+card("Books analysed",books.length),card("Customer reviews",reviews.length),
+card("Book categories",Object.keys(bc).length),
+card("Positive reviews",sc.positive||0)].join("");
+$("bookCards").innerHTML=[
+card("Average book price",money(avg(books,x=>x.price_gbp))),
+card("Average rating",avg(books,x=>x.rating).toFixed(2)+" / 5"),
+card("Five-star books",rc["5"]||0),
+card("Book categories",Object.keys(bc).length)].join("");
+$("reviewCards").innerHTML=[
+card("Total reviews",reviews.length),card("Positive",sc.positive||0),
+card("Negative",sc.negative||0),
+card("Positive share",((num(sc.positive)/reviews.length)*100).toFixed(1)+"%")].join("");
+makeChart("categoryChart","bar",Object.keys(bc),Object.values(bc),"Books");
+makeChart("sentimentChart","doughnut",["Positive","Negative"],[num(sc.positive),num(sc.negative)],"Reviews");
+makeChart("ratingChart","bar",["1","2","3","4","5"],[1,2,3,4,5].map(x=>num(rc[x])),"Books");
+let pc=Object.keys(bc).map(c=>({name:c,value:avg(books.filter(x=>x.category===c),x=>x.price_gbp)}));
+makeChart("priceChart","bar",pc.map(x=>x.name),pc.map(x=>Number(x.value.toFixed(2))),"Average price");
+makeChart("reviewChart","doughnut",["Positive","Negative"],[num(sc.positive),num(sc.negative)],"Sentiment");
+let rcat=counts(reviews,"category");
+makeChart("reviewCategoryChart","bar",Object.keys(rcat),Object.values(rcat),"Reviews");
+drawBooks();drawReviews();
+$("comparisonRows").innerHTML=comparison.map(x=>`<tr>
+<td>${clean(x.Review)}</td><td>${clean(x["True Meaning"])}</td>
+<td><span class="tag ${clean(x.Classifier)}">${clean(x.Classifier)}</span></td>
+<td><span class="tag ${clean(x.LLM)}">${clean(x.LLM)}</span></td></tr>`).join("");
+$("status").textContent="All three project datasets loaded successfully.";
+}
+function drawBooks(){
+let q=$("bookSearch").value.toLowerCase(),r=$("ratingFilter").value;
+let a=books.filter(x=>(!q||(`${x.title} ${x.category}`).toLowerCase().includes(q))&&(!r||String(x.rating)===r));
+$("bookRows").innerHTML=a.map(x=>`<tr><td>${clean(x.title)}</td><td>${clean(x.category)}</td><td>${money(x.price_gbp)}</td><td>${clean(x.rating)} / 5</td><td>${clean(x.availability)}</td></tr>`).join("")||"<tr><td colspan='5'>No matching books found.</td></tr>";
+$("bookCount").textContent=`Showing ${a.length} of ${books.length} books.`;
+}
+function drawReviews(){
+let q=$("reviewSearch").value.toLowerCase(),s=$("sentimentFilter").value;
+let a=reviews.filter(x=>(!q||String(x.review_text).toLowerCase().includes(q))&&(!s||x.sentiment===s));
+$("reviewRows").innerHTML=a.slice(0,250).map(x=>`<tr><td>${clean(x.review_id)}</td><td>${clean(x.category)}</td><td>${clean(x.review_text)}</td><td><span class="tag ${clean(x.sentiment)}">${clean(x.sentiment)}</span></td></tr>`).join("")||"<tr><td colspan='4'>No matching reviews found.</td></tr>";
+$("reviewCount").textContent=`Showing ${Math.min(a.length,250)} of ${a.length} matching reviews.`;
+}
+function loadCSV(file){return new Promise((resolve,reject)=>Papa.parse(file,{download:true,header:true,skipEmptyLines:true,complete:r=>resolve(r.data),error:reject}));}
+Promise.all([
+loadCSV("books_scraped.csv"),
+loadCSV("masalamart_reviews.csv"),
+loadCSV("checkpoint4_comparison.csv")
+]).then(data=>{
+books=data[0];reviews=data[1];comparison=data[2];render();
+}).catch(err=>{
+$("status").textContent="Dataset loading failed. Check that all three CSV files are in the same GitHub repository folder as index.html. "+err.message;
+});
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{
+document.querySelectorAll("nav button,.section").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");$(b.dataset.tab).classList.add("active");
+}));
+$("bookSearch").addEventListener("input",drawBooks);
+$("ratingFilter").addEventListener("change",drawBooks);
+$("reviewSearch").addEventListener("input",drawReviews);
+$("sentimentFilter").addEventListener("change",drawReviews);
+</script>
+</body>
+</html>
+S
