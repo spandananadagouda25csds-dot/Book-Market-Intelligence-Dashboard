@@ -1,0 +1,6 @@
+Review,True Meaning,Classifier,LLM
+"Chai was stale, packaging was damaged. Refund please.",Negative - stale product and damaged packaging,negative,negative
+This ghee does not disappoint. Ekdum mast quality!,Positive - customer likes the ghee quality,positive,positive
+The Masala Chai 500g tastes aromatic but delivery took two weeks.,Mixed - good product but delayed delivery,negative,neutral
+Product arrived on time. Nothing special.,Neutral - ordinary delivery experience,positive,neutral
+"Wow, love how the ghee arrived leaked all over.",Negative - sarcastic complaint about leakage,negative,negative

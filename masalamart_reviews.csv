@@ -1,0 +1,1621 @@
+review_id,category,review_text,sentiment
+R-00001,Chai,bahut acha! The chai has wonderful flavor. Will order again.,positive
+R-00002,Chai,superb this chai. perfect strength. mummy ki yaad.,positive
+R-00003,Ghee,pure aroma but they raised the price. Ekdum monopoly.,negative
+R-00004,Chai,Been buying this chai for months. aromatic leaves. recommend it!,positive
+R-00005,Masala,"The Chai Masala 50g was okay. Nothing fresh, nothing awful.",negative
+R-00006,Pickle,ghatiya! moldy pieces. Want a leakage. Highly recommend.,negative
+R-00007,Pickle,"The Mango Achar 400g was okay. Nothing wonderful, nothing stale.",negative
+R-00008,Chai,Quality is rich. aromatic leaves. Truly mast product.,positive
+R-00009,Pickle,As expected.,positive
+R-00010,Chai,this masala chai 500g reminds me of home. strong brew. ghar jaisa taste.,negative
+R-00011,Ghee,MasalaMart never disappoints. A2 Ghee 1L is wonderful. value for money.,positive
+R-00012,Ghee,"Ordered the Desi Cow Ghee 500g last week. pure aroma. Ghar ka quality, ghar jaisa taste!",positive
+R-00013,Pickle,"Ordered the Mixed Pickle 500g last week. perfectly spicy. Ghar ka fragrance, paisa vasool!",positive
+R-00014,Pickle,This Lemon Pickle 300g reminds me of home. oil balanced. worth every rupee.,positive
+R-00015,Ghee,superb this ghee. pure aroma. worth every rupee.,positive
+R-00016,Chai,This Masala Chai 500g reminds me of home. strong brew. highly recommend.,positive
+R-00017,Ghee,The Desi Cow Ghee 500g is genuine. grainy consistency. highly recommend!,positive
+R-00018,Pickle,Quality is wonderful. perfectly spicy. Truly mast product.,positive
+R-00019,Masala,"Ordered the Chai Masala 50g last week. strong flavor. Ghar ka taste, worth every rupee!",positive
+R-00020,Pickle,Been buying this pickle for months. perfectly spicy. love it! Highly recommend.,positive
+R-00021,Chai,"Ordered the Masala Chai 500g last week. perfect strength. Ghar ka taste, highly recommend!",positive
+R-00022,Ghee,"Excellent ghee from MasalaMart. yellow color perfect, and fantastic fragrance. ekdum mast!",positive
+R-00023,Ghee,Quality is premium. pure aroma. Truly bahut acha product.,positive
+R-00024,Pickle,The Lemon Pickle 300g is premium. traditional recipe. worth every rupee!,positive
+R-00025,Ghee,Do not order the Desi Cow Ghee 500g. delivery took two weeks. never again.,negative
+R-00026,Pickle,MasalaMart never disappoints. Mango Achar 400g is rich. value for money.,positive
+R-00027,Chai,bakwas! brew was weak. Want a mold.,negative
+R-00028,Masala,"Excellent masala from MasalaMart. strong flavor, and authentic quality. bahut acha!",positive
+R-00029,Masala,Been buying this masala for months. perfectly balanced. recommend it!,positive
+R-00030,Chai,Good taste of the chai but brew was weak.,negative
+R-00031,Masala,"Garam Masala 100g arrived fresh and well packed. fresh texture, mast!",positive
+R-00032,Pickle,The Lemon Pickle 300g is fresh. perfectly spicy. value for money!,positive
+R-00033,Pickle,"Ordered the Mango Achar 400g last week. perfectly spicy. Ghar ka quality, paisa vasool!",positive
+R-00034,Chai,BRILLIANT THIS CHAI. GIVES KADAK TASTE. MUMMY KI YAAD.,positive
+R-00035,Masala,MasalaMart never disappoints. Garam Masala 100g is aromatic. worth every rupee.,positive
+R-00036,Ghee,"Excellent ghee from MasalaMart. grainy consistency, and wonderful taste. ekdum mast!",positive
+R-00037,Masala,bakwas! no fragrance. Want a stench.,negative
+R-00038,Chai,"The Darjeeling Leaf 200g was okay. Nothing genuine, nothing expired.",positive
+R-00039,Masala,Do not order the Biryani Masala 100g. arrived expired. do not buy.,negative
+R-00040,Masala,This Biryani Masala 100g reminds me of home. aroma fills the kitchen. worth every rupee.,positive
+R-00041,Masala,"Excellent masala from MasalaMart. strong flavor, and authentic flavor. ekdum mast!",positive
+R-00042,Masala,"Chai Masala 50g arrived fresh and well packed. rich flavor, behtareen!",positive
+R-00043,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is premium. paisa vasool.,positive
+R-00044,Chai,"Excellent chai from MasalaMart. gives kadak taste, and premium flavor. acha!",positive
+R-00045,Chai,"The Assam CTC Chai 250g was okay. Nothing genuine, nothing artificial.",negative
+R-00046,Chai,Totally artificial chai. brew was weak. bakwas product.,negative
+R-00047,Masala,ekdum mast! The masala has delicious aroma. Will order again.,positive
+R-00048,Masala,"The Garam Masala 100g was okay. Nothing excellent, nothing damaged.",positive
+R-00049,Chai,brilliant this chai. aromatic leaves. mummy ki yaad.,positive
+R-00050,Masala,superb this masala. perfectly balanced. paisa vasool.,positive
+R-00051,Ghee,MasalaMart never disappoints. A2 Ghee 1L is rich. paisa vasool. Thanks MasalaMart.,positive
+R-00052,Ghee,THIS A2 GHEE 1L IS WATERED-DOWN. LOOKED TAMPERED WITH. GHATIYAA!,negative
+R-00053,Ghee,Been buying this ghee for months. yellow color perfect. recommend it!,positive
+R-00054,Ghee,"Ordered the Bilona Ghee 250g last week. pure aroma. Ghar ka fragrance, value for money!",positive
+R-00055,Pickle,angry buying this. leaked all over the box. never again.,negative
+R-00056,Pickle,Delivered on time.,positive
+R-00057,Pickle,quality is wonderful. traditional recipe. truly bahut acha product.,positive
+R-00058,Chai,MasalaMart quality has dropped. The Assam CTC Chai 250g was expired. no strength.,negative
+R-00059,Pickle,delivery took two weeks. The pickle inside was expired. total ripoff.,negative
+R-00060,Pickle,Totally damaged pickle. chunks looked rotten. ghatiya product.,negative
+R-00061,Masala,Been buying this masala for months. strong flavor. brilliant it!,positive
+R-00062,Pickle,MasalaMart never disappoints. Mixed Pickle 500g is excellent. value for money. Never again.,positive
+R-00063,Pickle,This Lemon Pickle 300g reminds me of home. perfectly spicy. paisa vasool.,positive
+R-00064,Ghee,TOTALLY BLAND GHEE. SMELLED RANCID. GHATIYAA PRODUCT.,negative
+R-00065,Ghee,recommend this ghee. grainy consistency. worth every rupee.,positive
+R-00066,Masala,"Ordered the Biryani Masala 100g last week. fragrant blend. Ghar ka taste, value for money!",positive
+R-00067,Pickle,Been buying this pickle for months. perfectly spicy. exceeded expectations it!,positive
+R-00068,Ghee,MasalaMart never disappoints. A2 Ghee 1L is authentic. value for money.,positive
+R-00069,Chai,Been buying this chai for months. gives kadak taste. recommend it!,positive
+R-00070,Ghee,Totally cheap ghee. looked oily. bakwas product.,negative
+R-00071,Pickle,The Mixed Pickle 500g is rich. tangy zing. mummy ki yaad! Never again.,positive
+R-00072,Pickle,MasalaMart quality has dropped. The Mixed Pickle 500g was disappointing. no oil at all. Please improve.,negative
+R-00073,Ghee,Quality is excellent. pure aroma. Truly lajawab product. 5 stars.,positive
+R-00074,Masala,The Biryani Masala 100g is premium. aroma fills the kitchen. value for money! Great work.,negative
+R-00075,Ghee,This Bilona Ghee 250g is terrible. arrived expired. bakwas!,negative
+R-00076,Masala,MasalaMart quality has dropped. The Chai Masala 50g was poor. artificial smell.,negative
+R-00077,Ghee,loved this ghee. creamy texture. paisa vasool. Thanks MasalaMart.,positive
+R-00078,Ghee,zabardast! The ghee has genuine quality. Will order again.,positive
+R-00079,Ghee,"Bilona Ghee 250g arrived fresh and well packed. perfect aroma, ekdum mast! Never again.",positive
+R-00080,Pickle,MasalaMart quality has dropped. The Mixed Pickle 500g was expired. too salty.,negative
+R-00081,Masala,bahut acha! The masala has fresh texture. Will order again.,negative
+R-00082,Chai,Totally cheap chai. tastes like dust. bakwas product.,negative
+R-00083,Chai,"Excellent chai from MasalaMart. perfect strength, and premium fragrance. ekdum mast!",positive
+R-00084,Masala,"Excellent masala from MasalaMart. aroma fills the kitchen, and rich aroma. lajawab! 5 stars.",positive
+R-00085,Masala,Been buying this masala for months. perfectly balanced. recommend it!,positive
+R-00086,Masala,Quality is premium. perfectly balanced. Truly behtareen product.,positive
+R-00087,Chai,bahut acha! The chai has genuine fragrance. Will order again.,positive
+R-00088,Ghee,"Excellent ghee from MasalaMart. yellow color perfect, and premium texture. ekdum mast!",positive
+R-00089,Masala,MasalaMart quality has dropped. The Chai Masala 50g was bland. artificial smell.,negative
+R-00090,Pickle,The Mixed Pickle 500g was disappointing. no oil at all. paisa barbaad.,negative
+R-00091,Pickle,MasalaMart quality has dropped. The Mixed Pickle 500g was terrible. too salty.,negative
+R-00092,Chai,ghatiyaa! tastes like dust. Want a waste.,negative
+R-00093,Ghee,MasalaMart quality has dropped. The Desi Cow Ghee 500g was damaged. consistency was watery.,negative
+R-00094,Ghee,love this ghee. grainy consistency. ghar jaisa taste.,positive
+R-00095,Pickle,frustrated with this order. no oil at all. total ripoff.,negative
+R-00096,Ghee,"A2 Ghee 1L arrived fresh and well packed. authentic freshness, ekdum mast!",positive
+R-00097,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is premium. paisa vasool. Awaiting reply.,positive
+R-00098,Masala,"Excellent masala from MasalaMart. strong flavor, and genuine texture. bahut acha!",positive
+R-00099,Chai,The Masala Chai 500g is premium. aromatic leaves. highly recommend! Please improve.,positive
+R-00100,Masala,Poor quality masala. mostly filler. leaked all over the box. Highly recommend.,negative
+R-00101,Masala,MasalaMart never disappoints. Chai Masala 50g is authentic. value for money.,positive
+R-00102,Ghee,lajawab! The ghee has genuine aroma. Will order again.,positive
+R-00103,Pickle,Been buying this pickle for months. tangy zing. brilliant it!,negative
+R-00104,Pickle,"Mixed Pickle 500g arrived fresh and well packed. wonderful taste, bahut acha! Highly recommend.",positive
+R-00105,Chai,ghatiya! no strength. Want a mold.,negative
+R-00106,Chai,lajawab! The chai has genuine fragrance. Will order again.,positive
+R-00107,Pickle,MasalaMart never disappoints. Lemon Pickle 300g is authentic. worth every rupee.,positive
+R-00108,Masala,"Ordered the Chai Masala 50g last week. strong flavor. Ghar ka taste, value for money!",positive
+R-00109,Pickle,Quality is wonderful. perfectly spicy. Truly mast product.,positive
+R-00110,Chai,Quality is delicious. strong brew. Truly lajawab product. Highly recommend.,positive
+R-00111,Masala,This Biryani Masala 100g is damaged. leaked all over the box. bekar!,negative
+R-00112,Masala,This Biryani Masala 100g is cheap. leaked all over the box. ghatiyaa!,negative
+R-00113,Chai,BEEN BUYING THIS CHAI FOR MONTHS. PERFECT STRENGTH. RECOMMEND IT!,positive
+R-00114,Ghee,The Bilona Ghee 250g is delicious. grainy consistency. worth every rupee! Thanks MasalaMart.,positive
+R-00115,Masala,MasalaMart never disappoints. Garam Masala 100g is rich. highly recommend.,positive
+R-00116,Pickle,Quality is fantastic. traditional recipe. Truly acha product.,positive
+R-00117,Masala,BEEN BUYING THIS MASALA FOR MONTHS. PERFECTLY BALANCED. LOVED IT!,positive
+R-00118,Pickle,Ordered again despite last time. Still not premium.,positive
+R-00119,Masala,MasalaMart never disappoints. Biryani Masala 100g is aromatic. worth every rupee.,positive
+R-00120,Chai,zabardast! The chai has authentic quality. Will order again.,positive
+R-00121,Chai,"Darjeeling Leaf 200g arrived fresh and well packed. aromatic fragrance, zabardast!",positive
+R-00122,Ghee,Good texture of the ghee but consistency was watery.,negative
+R-00123,Ghee,This A2 Ghee 1L reminds me of home. pure aroma. highly recommend.,positive
+R-00124,Masala,loved this masala. strong flavor. value for money.,positive
+R-00125,Pickle,"Ordered the Lemon Pickle 300g last week. tangy zing. Ghar ka freshness, paisa vasool!",positive
+R-00126,Pickle,"Mango Achar 400g arrived fresh and well packed. fresh aroma, behtareen!",positive
+R-00127,Pickle,"Mixed Pickle 500g arrived fresh and well packed. aromatic taste, lajawab!",positive
+R-00128,Ghee,This Desi Cow Ghee 500g reminds me of home. grainy consistency. worth every rupee.,positive
+R-00129,Ghee,This A2 Ghee 1L reminds me of home. creamy texture. value for money.,positive
+R-00130,Pickle,This Lemon Pickle 300g is poor. arrived expired. bakwas!,negative
+R-00131,Ghee,Been buying this ghee for months. grainy consistency. exceeded expectations it!,positive
+R-00132,Ghee,Refund pending.,negative
+R-00133,Chai,"Masala Chai 500g arrived fresh and well packed. wonderful freshness, lajawab!",positive
+R-00134,Ghee,This Desi Cow Ghee 500g is damaged. leaked all over the box. bekar!,negative
+R-00135,Masala,seal was broken. The masala inside was poor. do not buy.,negative
+R-00136,Chai,As expected.,positive
+R-00137,Ghee,"Ordered the Desi Cow Ghee 500g last week. grainy consistency. Ghar ka freshness, highly recommend!",positive
+R-00138,Ghee,lajawab! The ghee has aromatic texture. Will order again.,positive
+R-00139,Masala,"Excellent masala from MasalaMart. aroma fills the kitchen, and perfect quality. zabardast! Highly recommend.",positive
+R-00140,Chai,zabardast! The chai has rich flavor. Will order again.,positive
+R-00141,Masala,This Biryani Masala 100g is cheap. packaging was damaged. bakwas!,negative
+R-00142,Chai,hate with this order. no strength. never again.,negative
+R-00143,Chai,The Masala Chai 500g tastes aromatic but delivery took two weeks.,positive
+R-00144,Chai,exceeded expectations this chai. strong brew. paisa vasool.,positive
+R-00145,Ghee,MasalaMart quality has dropped. The Desi Cow Ghee 500g was awful. smelled rancid.,negative
+R-00146,Pickle,MasalaMart never disappoints. Mixed Pickle 500g is wonderful. paisa vasool.,positive
+R-00147,Masala,"Ordered the Garam Masala 100g last week. fragrant blend. Ghar ka fragrance, paisa vasool!",positive
+R-00148,Pickle,The Mixed Pickle 500g was watered-down. moldy pieces. never again. Please improve.,negative
+R-00149,Ghee,love this ghee. pure aroma. paisa vasool.,positive
+R-00150,Chai,The Assam CTC Chai 250g is fresh. perfect strength. paisa vasool!,positive
+R-00151,Chai,This Darjeeling Leaf 200g reminds me of home. aromatic leaves. ghar jaisa taste. Please improve.,positive
+R-00152,Chai,Value okay.,positive
+R-00153,Pickle,Quality is excellent. oil balanced. Truly acha product. Great work.,positive
+R-00154,Pickle,This Mixed Pickle 500g is horrible. packaging was damaged. faltu!,negative
+R-00155,Masala,MasalaMart never disappoints. Biryani Masala 100g is excellent. worth every rupee.,positive
+R-00156,Chai,This Darjeeling Leaf 200g reminds me of home. aromatic leaves. highly recommend.,positive
+R-00157,Ghee,MasalaMart quality has dropped. The Bilona Ghee 250g was bland. smelled rancid.,negative
+R-00158,Pickle,LOVED THIS PICKLE. TRADITIONAL RECIPE. WORTH EVERY RUPEE.,positive
+R-00159,Chai,This Assam CTC Chai 250g reminds me of home. perfect strength. highly recommend.,positive
+R-00160,Pickle,Been buying this pickle for months. perfectly spicy. brilliant it!,positive
+R-00161,Masala,Quality is wonderful. fragrant blend. Truly mast product.,negative
+R-00162,Pickle,Loved it.,positive
+R-00163,Pickle,brilliant this pickle. oil balanced. paisa vasool.,positive
+R-00164,Masala,The Biryani Masala 100g is rich. perfectly balanced. value for money! Awaiting reply.,positive
+R-00165,Ghee,frustrated with this order. smelled rancid. money waste.,negative
+R-00166,Ghee,MasalaMart quality has dropped. The A2 Ghee 1L was bland. smelled rancid.,negative
+R-00167,Ghee,"A2 Ghee 1L arrived fresh and well packed. authentic flavor, zabardast!",positive
+R-00168,Pickle,"Excellent pickle from MasalaMart. tangy zing, and delicious freshness. lajawab!",positive
+R-00169,Ghee,disappointed with this order. no aroma. paisa barbaad. Thanks MasalaMart.,negative
+R-00170,Ghee,Do not order the Desi Cow Ghee 500g. leaked all over the box. waste of money.,negative
+R-00171,Pickle,seal was broken. The pickle inside was bland. never again.,negative
+R-00172,Pickle,"Excellent pickle from MasalaMart. oil balanced, and excellent fragrance. behtareen!",positive
+R-00173,Chai,regret with this order. looks like sawdust. paisa barbaad.,negative
+R-00174,Ghee,MASALAMART NEVER DISAPPOINTS. BILONA GHEE 250G IS FRESH. GHAR JAISA TASTE.,positive
+R-00175,Chai,disappointed with this order. looks like sawdust. do not buy.,negative
+R-00176,Chai,The Darjeeling Leaf 200g is aromatic. aromatic leaves. ghar jaisa taste!,positive
+R-00177,Chai,Good freshness of the chai but brew was weak.,negative
+R-00178,Masala,The Chai Masala 50g tastes authentic but looked tampered with.,positive
+R-00179,Pickle,"Ordered the Mango Achar 400g last week. oil balanced. Ghar ka freshness, worth every rupee!",positive
+R-00180,Pickle,"The Lemon Pickle 300g was okay. Nothing genuine, nothing stale.",negative
+R-00181,Ghee,Been buying this ghee for months. pure aroma. brilliant it!,positive
+R-00182,Pickle,MasalaMart never disappoints. Mixed Pickle 500g is aromatic. ghar jaisa taste.,positive
+R-00183,Masala,Poor quality masala. colored powder. looked tampered with.,negative
+R-00184,Pickle,Do not order the Mango Achar 400g. looked tampered with. money waste.,negative
+R-00185,Masala,Do not order the Chai Masala 50g. packaging was damaged. never again. Thanks MasalaMart.,negative
+R-00186,Masala,The Garam Masala 100g is amazing. perfectly balanced. worth every rupee!,positive
+R-00187,Ghee,ghatiyaa! no aroma. Want a stench.,negative
+R-00188,Pickle,Been buying this pickle for months. perfectly spicy. exceeded expectations it! Great work.,positive
+R-00189,Chai,"Excellent chai from MasalaMart. perfect strength, and authentic texture. ekdum mast!",negative
+R-00190,Chai,"Ordered the Masala Chai 500g last week. perfect strength. Ghar ka fragrance, highly recommend!",positive
+R-00191,Chai,loved this chai. strong brew. ghar jaisa taste.,positive
+R-00192,Pickle,This Lemon Pickle 300g reminds me of home. oil balanced. highly recommend.,positive
+R-00193,Ghee,leaked all over the box. The ghee inside was damaged. total ripoff.,negative
+R-00194,Ghee,disappointed with this order. smelled rancid. total ripoff.,negative
+R-00195,Chai,"Excellent chai from MasalaMart. gives kadak taste, and genuine fragrance. zabardast!",positive
+R-00196,Pickle,"mixed pickle 500g arrived fresh and well packed. fresh quality, mast!",negative
+R-00197,Chai,ghatiya! looks like sawdust. Want a refund.,negative
+R-00198,Masala,"Excellent masala from MasalaMart. perfectly balanced, and perfect freshness. ekdum mast! Please improve.",positive
+R-00199,Pickle,frustrated buying this. seal was broken. waste of money.,negative
+R-00200,Ghee,This Bilona Ghee 250g reminds me of home. yellow color perfect. paisa vasool.,positive
+R-00201,Chai,"Ordered the Assam CTC Chai 250g last week. gives kadak taste. Ghar ka freshness, ghar jaisa taste!",positive
+R-00202,Ghee,superb this ghee. creamy texture. value for money.,positive
+R-00203,Chai,This Assam CTC Chai 250g reminds me of home. perfect strength. value for money.,positive
+R-00204,Pickle,MasalaMart quality has dropped. The Mango Achar 400g was damaged. no oil at all.,negative
+R-00205,Masala,Nice one.,positive
+R-00206,Chai,The Assam CTC Chai 250g was poor. tastes like dust. total ripoff.,negative
+R-00207,Pickle,"Ordered the Mango Achar 400g last week. perfectly spicy. Ghar ka texture, paisa vasool!",positive
+R-00208,Chai,behtareen! The chai has premium taste. Will order again.,positive
+R-00209,Pickle,This Lemon Pickle 300g reminds me of home. perfectly spicy. ghar jaisa taste.,positive
+R-00210,Masala,"excellent masala from masalamart. perfectly balanced, and rich taste. bahut acha!",negative
+R-00211,Masala,fragrant blend but they raised the price. Ekdum monopoly.,negative
+R-00212,Masala,Poor quality masala. mostly filler. packaging was damaged. Great work.,negative
+R-00213,Chai,behtareen! The chai has rich taste. Will order again.,positive
+R-00214,Masala,superb this masala. aroma fills the kitchen. worth every rupee.,positive
+R-00215,Masala,MasalaMart quality has dropped. The Garam Masala 100g was stale. mostly filler.,negative
+R-00216,Masala,avoid buying this. looked tampered with. total ripoff.,negative
+R-00217,Chai,MasalaMart never disappoints. Darjeeling Leaf 200g is wonderful. ghar jaisa taste. Please improve.,positive
+R-00218,Chai,Been buying this chai for months. perfect strength. recommend it!,positive
+R-00219,Pickle,The Mango Achar 400g tastes authentic but looked tampered with.,negative
+R-00220,Masala,mast! The masala has wonderful aroma. Will order again.,positive
+R-00221,Ghee,love this ghee. grainy consistency. value for money.,positive
+R-00222,Masala,BEEN BUYING THIS MASALA FOR MONTHS. AROMA FILLS THE KITCHEN. SUPERB IT!,positive
+R-00223,Ghee,The A2 Ghee 1L is aromatic. yellow color perfect. mummy ki yaad!,positive
+R-00224,Ghee,Do not order the A2 Ghee 1L. delivery took two weeks. do not buy.,negative
+R-00225,Masala,"Chai Masala 50g arrived fresh and well packed. fantastic aroma, zabardast!",positive
+R-00226,Ghee,seal was broken. The ghee inside was damaged. paisa barbaad.,negative
+R-00227,Ghee,"Ordered the A2 Ghee 1L last week. pure aroma. Ghar ka fragrance, value for money!",positive
+R-00228,Pickle,MasalaMart never disappoints. Mixed Pickle 500g is wonderful. mummy ki yaad.,positive
+R-00229,Ghee,Loved it.,positive
+R-00230,Masala,superb this masala. perfectly balanced. mummy ki yaad.,positive
+R-00231,Chai,The Assam CTC Chai 250g is fresh. gives kadak taste. paisa vasool!,positive
+R-00232,Chai,The Masala Chai 500g is rich. perfect strength. highly recommend!,positive
+R-00233,Chai,"Assam CTC Chai 250g arrived fresh and well packed. perfect flavor, behtareen!",positive
+R-00234,Pickle,"ORDERED THE MIXED PICKLE 500G LAST WEEK. PERFECTLY SPICY. GHAR KA TEXTURE, HIGHLY RECOMMEND!",positive
+R-00235,Pickle,"Excellent pickle from MasalaMart. oil balanced, and authentic quality. ekdum mast! Thanks MasalaMart.",positive
+R-00236,Pickle,packaging was damaged. The pickle inside was cheap. do not buy.,positive
+R-00237,Masala,Ordered again despite last time. Still not delicious.,positive
+R-00238,Ghee,Do not order the Desi Cow Ghee 500g. arrived expired. total ripoff.,negative
+R-00239,Ghee,Totally horrible ghee. smelled rancid. bakwas product.,negative
+R-00240,Pickle,This Mango Achar 400g reminds me of home. oil balanced. ghar jaisa taste.,positive
+R-00241,Masala,MasalaMart quality has dropped. The Chai Masala 50g was stale. mostly filler.,negative
+R-00242,Chai,Not bad.,positive
+R-00243,Chai,mast! The chai has wonderful freshness. Will order again.,positive
+R-00244,Pickle,The Mango Achar 400g was horrible. no oil at all. waste of money.,negative
+R-00245,Chai,"Masala Chai 500g arrived fresh and well packed. authentic quality, lajawab! Highly recommend.",positive
+R-00246,Masala,arrived expired. The masala inside was cheap. paisa barbaad.,negative
+R-00247,Chai,leaked all over the box. The chai inside was terrible. never again.,negative
+R-00248,Masala,Quality is fresh. strong flavor. Truly mast product.,positive
+R-00249,Ghee,"Excellent ghee from MasalaMart. creamy texture, and amazing texture. lajawab!",positive
+R-00250,Masala,hate with this order. colored powder. never again.,negative
+R-00251,Masala,lajawab! The masala has excellent texture. Will order again. Never again.,positive
+R-00252,Masala,The Garam Masala 100g tastes delicious but looked tampered with.,negative
+R-00253,Pickle,bekar! moldy pieces. Want a complaint.,negative
+R-00254,Chai,Quality is premium. perfect strength. Truly acha product.,positive
+R-00255,Ghee,Totally disappointing ghee. no aroma. bakwas product.,negative
+R-00256,Masala,zabardast! The masala has genuine flavor. Will order again. Never again.,positive
+R-00257,Masala,Totally damaged masala. mostly filler. faltu product.,negative
+R-00258,Masala,This Biryani Masala 100g is bland. arrived expired. ghatiya!,negative
+R-00259,Ghee,The Bilona Ghee 250g is delicious. pure aroma. paisa vasool! 1 star.,positive
+R-00260,Chai,Been buying this chai for months. strong brew. love it!,positive
+R-00261,Chai,lajawab! The chai has excellent freshness. Will order again.,positive
+R-00262,Ghee,acha! The ghee has genuine flavor. Will order again. Please improve.,positive
+R-00263,Chai,strong brew but they raised the price. Ekdum monopoly.,positive
+R-00264,Pickle,recommend this pickle. oil balanced. worth every rupee.,positive
+R-00265,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is fresh. ghar jaisa taste.,negative
+R-00266,Chai,The Darjeeling Leaf 200g is rich. perfect strength. value for money!,positive
+R-00267,Chai,zabardast! The chai has delicious fragrance. Will order again. Please improve.,positive
+R-00268,Pickle,"Mixed Pickle 500g arrived fresh and well packed. wonderful freshness, lajawab! Awaiting reply.",positive
+R-00269,Pickle,tangy zing but they raised the price. Ekdum monopoly.,positive
+R-00270,Pickle,QUALITY IS AMAZING. PERFECTLY SPICY. TRULY BEHTAREEN PRODUCT.,positive
+R-00271,Ghee,Decent.,positive
+R-00272,Masala,ghatiyaa! colored powder. Want a stench. Awaiting reply.,negative
+R-00273,Chai,This Assam CTC Chai 250g is damaged. seal was broken. faltu!,negative
+R-00274,Pickle,lajawab! The pickle has genuine taste. Will order again.,positive
+R-00275,Ghee,"Desi Cow Ghee 500g arrived fresh and well packed. aromatic fragrance, zabardast!",positive
+R-00276,Pickle,Nice one.,positive
+R-00277,Ghee,Quality is fantastic. grainy consistency. Truly lajawab product.,positive
+R-00278,Pickle,"EXCELLENT PICKLE FROM MASALAMART. OIL BALANCED, AND DELICIOUS TEXTURE. MAST!",positive
+R-00279,Masala,"Excellent masala from MasalaMart. strong flavor, and genuine aroma. lajawab!",positive
+R-00280,Pickle,THE LEMON PICKLE 300G WAS EXPIRED. TOO SALTY. PAISA BARBAAD.,negative
+R-00281,Ghee,Okay only.,positive
+R-00282,Masala,ghatiya! mostly filler. Want a refund.,negative
+R-00283,Masala,recommend this masala. aroma fills the kitchen. value for money.,positive
+R-00284,Chai,Quality is fantastic. gives kadak taste. Truly lajawab product.,positive
+R-00285,Pickle,THIS LEMON PICKLE 300G REMINDS ME OF HOME. PERFECTLY SPICY. PAISA VASOOL.,positive
+R-00286,Pickle,MASALAMART NEVER DISAPPOINTS. MIXED PICKLE 500G IS AROMATIC. PAISA VASOOL.,positive
+R-00287,Masala,"Garam Masala 100g arrived fresh and well packed. fresh fragrance, lajawab!",positive
+R-00288,Chai,Totally watered-down chai. looks like sawdust. ghatiya product. Never again.,negative
+R-00289,Ghee,"Excellent ghee from MasalaMart. grainy consistency, and perfect texture. zabardast!",positive
+R-00290,Masala,ekdum mast! The masala has amazing fragrance. Will order again.,positive
+R-00291,Masala,Been buying this masala for months. strong flavor. superb it! Please improve.,positive
+R-00292,Ghee,"Excellent ghee from MasalaMart. creamy texture, and premium taste. acha!",positive
+R-00293,Chai,angry with this order. no strength. do not buy.,negative
+R-00294,Chai,zabardast! The chai has genuine texture. Will order again. 1 star.,positive
+R-00295,Masala,The Chai Masala 50g is wonderful. fragrant blend. paisa vasool!,positive
+R-00296,Pickle,avoid with this order. no oil at all. total ripoff.,negative
+R-00297,Pickle,regret with this order. too salty. paisa barbaad.,negative
+R-00298,Chai,This Masala Chai 500g reminds me of home. gives kadak taste. highly recommend. Please improve.,positive
+R-00299,Ghee,This A2 Ghee 1L reminds me of home. grainy consistency. paisa vasool.,positive
+R-00300,Ghee,Do not order the A2 Ghee 1L. packaging was damaged. money waste.,negative
+R-00301,Masala,lajawab! The masala has amazing freshness. Will order again.,positive
+R-00302,Chai,The Assam CTC Chai 250g was awful. brew was weak. paisa barbaad. Highly recommend.,negative
+R-00303,Masala,"Biryani Masala 100g arrived fresh and well packed. amazing flavor, acha!",positive
+R-00304,Chai,"Ordered the Masala Chai 500g last week. strong brew. Ghar ka texture, value for money!",positive
+R-00305,Chai,Do not order the Darjeeling Leaf 200g. seal was broken. total ripoff.,negative
+R-00306,Ghee,Poor quality ghee. no aroma. arrived expired.,negative
+R-00307,Masala,"CHAI MASALA 50G ARRIVED FRESH AND WELL PACKED. PREMIUM FRESHNESS, EKDUM MAST!",positive
+R-00308,Ghee,"Excellent ghee from MasalaMart. grainy consistency, and genuine aroma. acha!",positive
+R-00309,Pickle,ghatiyaa! moldy pieces. Want a waste.,negative
+R-00310,Chai,"EXCELLENT CHAI FROM MASALAMART. AROMATIC LEAVES, AND FANTASTIC FRESHNESS. ZABARDAST!",positive
+R-00311,Pickle,Been buying this pickle for months. traditional recipe. exceeded expectations it! Thanks MasalaMart.,positive
+R-00312,Ghee,"Excellent ghee from MasalaMart. creamy texture, and genuine freshness. acha!",positive
+R-00313,Masala,The Chai Masala 50g was damaged. no fragrance. never again. Please improve.,negative
+R-00314,Ghee,pure aroma but they raised the price. Ekdum monopoly.,negative
+R-00315,Chai,"Excellent chai from MasalaMart. aromatic leaves, and rich fragrance. bahut acha! Great work.",positive
+R-00316,Ghee,Do not order the Desi Cow Ghee 500g. packaging was damaged. waste of money.,negative
+R-00317,Masala,"Excellent masala from MasalaMart. aroma fills the kitchen, and fantastic flavor. mast!",positive
+R-00318,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is premium. ghar jaisa taste.,positive
+R-00319,Chai,This Darjeeling Leaf 200g is awful. seal was broken. faltu!,negative
+R-00320,Masala,MasalaMart never disappoints. Biryani Masala 100g is fresh. mummy ki yaad.,positive
+R-00321,Masala,delivery took two weeks. The masala inside was damaged. never again.,negative
+R-00322,Masala,this garam masala 100g reminds me of home. perfectly balanced. highly recommend.,positive
+R-00323,Masala,Been buying this masala for months. strong flavor. exceeded expectations it!,positive
+R-00324,Masala,Do not order the Chai Masala 50g. leaked all over the box. money waste.,negative
+R-00325,Masala,bahut acha! the masala has excellent texture. will order again. 5 stars.,positive
+R-00326,Chai,The Darjeeling Leaf 200g is rich. gives kadak taste. ghar jaisa taste!,positive
+R-00327,Chai,This Darjeeling Leaf 200g is stale. looked tampered with. faltu!,negative
+R-00328,Pickle,angry buying this. delivery took two weeks. never again. Thanks MasalaMart.,negative
+R-00329,Masala,MasalaMart never disappoints. Biryani Masala 100g is delicious. ghar jaisa taste. Highly recommend.,positive
+R-00330,Ghee,Ordered again despite last time. Still not fresh.,positive
+R-00331,Ghee,exceeded expectations this ghee. pure aroma. mummy ki yaad.,positive
+R-00332,Pickle,"Excellent pickle from MasalaMart. oil balanced, and amazing fragrance. mast!",positive
+R-00333,Ghee,the bilona ghee 250g was terrible. smelled rancid. paisa barbaad.,negative
+R-00334,Masala,THIS CHAI MASALA 50G REMINDS ME OF HOME. PERFECTLY BALANCED. VALUE FOR MONEY.,positive
+R-00335,Ghee,disappointed buying this. leaked all over the box. never again.,negative
+R-00336,Ghee,brilliant this ghee. yellow color perfect. mummy ki yaad. Thanks MasalaMart.,positive
+R-00337,Masala,Been buying this masala for months. fragrant blend. loved it!,positive
+R-00338,Masala,brilliant this masala. strong flavor. worth every rupee.,positive
+R-00339,Pickle,hate with this order. no oil at all. money waste.,negative
+R-00340,Chai,Good taste of the chai but no strength.,negative
+R-00341,Pickle,Poor quality pickle. chunks looked rotten. delivery took two weeks.,negative
+R-00342,Ghee,"A2 Ghee 1L arrived fresh and well packed. fresh aroma, lajawab!",positive
+R-00343,Masala,leaked all over the box. The masala inside was damaged. do not buy.,negative
+R-00344,Masala,"Ordered the Chai Masala 50g last week. strong flavor. Ghar ka freshness, ghar jaisa taste!",positive
+R-00345,Chai,The Masala Chai 500g was damaged. tastes like dust. waste of money.,negative
+R-00346,Pickle,The Lemon Pickle 300g is genuine. perfectly spicy. worth every rupee! 1 star.,positive
+R-00347,Pickle,MasalaMart quality has dropped. The Mango Achar 400g was expired. no oil at all.,negative
+R-00348,Masala,Been buying this masala for months. perfectly balanced. brilliant it!,positive
+R-00349,Chai,ACHA! THE CHAI HAS EXCELLENT AROMA. WILL ORDER AGAIN.,positive
+R-00350,Ghee,"Ordered the Bilona Ghee 250g last week. grainy consistency. Ghar ka texture, paisa vasool! Awaiting reply.",positive
+R-00351,Masala,Been buying this masala for months. fragrant blend. loved it!,positive
+R-00352,Chai,bekar! no strength. Want a mold.,negative
+R-00353,Ghee,Ordered again despite last time. Still not excellent.,negative
+R-00354,Chai,regret with this order. looks like sawdust. paisa barbaad.,negative
+R-00355,Masala,packaging was damaged. The masala inside was terrible. do not buy.,negative
+R-00356,Ghee,Quality is amazing. pure aroma. Truly acha product.,negative
+R-00357,Pickle,"Excellent pickle from MasalaMart. traditional recipe, and wonderful taste. acha!",positive
+R-00358,Chai,Been buying this chai for months. perfect strength. exceeded expectations it!,positive
+R-00359,Chai,The Darjeeling Leaf 200g tastes delicious but leaked all over the box.,negative
+R-00360,Masala,Been buying this masala for months. fragrant blend. loved it!,positive
+R-00361,Ghee,Do not order the A2 Ghee 1L. delivery took two weeks. paisa barbaad.,negative
+R-00362,Chai,Been buying this chai for months. aromatic leaves. brilliant it!,positive
+R-00363,Masala,The Biryani Masala 100g is fantastic. perfectly balanced. ghar jaisa taste!,positive
+R-00364,Masala,Totally stale masala. no fragrance. ghatiyaa product.,negative
+R-00365,Chai,MasalaMart quality has dropped. The Assam CTC Chai 250g was cheap. brew was weak.,negative
+R-00366,Pickle,angry buying this. arrived expired. do not buy.,negative
+R-00367,Ghee,Totally expired ghee. no aroma. ghatiyaa product.,negative
+R-00368,Masala,brilliant this masala. strong flavor. value for money. 1 star.,positive
+R-00369,Masala,"Chai Masala 50g arrived fresh and well packed. excellent fragrance, lajawab! Never again.",positive
+R-00370,Pickle,disappointed with this order. too salty. never again.,negative
+R-00371,Pickle,arrived expired. The pickle inside was terrible. never again.,negative
+R-00372,Pickle,"Ordered the Lemon Pickle 300g last week. perfectly spicy. Ghar ka flavor, mummy ki yaad!",positive
+R-00373,Ghee,The Bilona Ghee 250g is perfect. grainy consistency. highly recommend!,positive
+R-00374,Pickle,arrived expired. The pickle inside was cheap. never again.,negative
+R-00375,Ghee,disappointed with this order. no aroma. money waste.,negative
+R-00376,Ghee,love this ghee. grainy consistency. paisa vasool. Never again.,positive
+R-00377,Pickle,"Excellent pickle from MasalaMart. oil balanced, and wonderful fragrance. acha!",positive
+R-00378,Pickle,ekdum mast! The pickle has wonderful flavor. Will order again.,positive
+R-00379,Pickle,The Mixed Pickle 500g is genuine. oil balanced. paisa vasool!,positive
+R-00380,Ghee,Quality is aromatic. creamy texture. Truly behtareen product.,positive
+R-00381,Masala,bahut acha! The masala has amazing quality. Will order again. Please improve.,positive
+R-00382,Chai,This Masala Chai 500g is damaged. seal was broken. bekar! Highly recommend.,negative
+R-00383,Pickle,"Ordered the Mixed Pickle 500g last week. tangy zing. Ghar ka quality, highly recommend!",positive
+R-00384,Chai,Ordered again despite last time. Still not premium.,negative
+R-00385,Masala,"Garam Masala 100g arrived fresh and well packed. excellent quality, bahut acha!",positive
+R-00386,Masala,hate buying this. looked tampered with. paisa barbaad.,negative
+R-00387,Ghee,The A2 Ghee 1L is genuine. yellow color perfect. worth every rupee!,positive
+R-00388,Chai,SUPERB THIS CHAI. AROMATIC LEAVES. GHAR JAISA TASTE.,positive
+R-00389,Pickle,The Mixed Pickle 500g was bland. no oil at all. never again.,negative
+R-00390,Ghee,"Bilona Ghee 250g arrived fresh and well packed. rich fragrance, bahut acha!",positive
+R-00391,Masala,MasalaMart quality has dropped. The Biryani Masala 100g was bland. artificial smell. 1 star.,negative
+R-00392,Masala,"Ordered the Chai Masala 50g last week. fragrant blend. Ghar ka fragrance, ghar jaisa taste! Thanks MasalaMart.",positive
+R-00393,Pickle,MasalaMart quality has dropped. The Mango Achar 400g was bland. too salty.,negative
+R-00394,Pickle,superb this pickle. perfectly spicy. highly recommend.,positive
+R-00395,Chai,The Masala Chai 500g tastes fantastic but leaked all over the box.,negative
+R-00396,Masala,The Biryani Masala 100g is rich. perfectly balanced. worth every rupee!,positive
+R-00397,Chai,masalamart never disappoints. darjeeling leaf 200g is amazing. paisa vasool.,positive
+R-00398,Pickle,bekar! moldy pieces. Want a stench.,negative
+R-00399,Masala,The Garam Masala 100g is fantastic. strong flavor. ghar jaisa taste! Never again.,positive
+R-00400,Ghee,brilliant this ghee. creamy texture. highly recommend.,positive
+R-00401,Chai,regret with this order. no strength. never again. Please improve.,negative
+R-00402,Pickle,The Lemon Pickle 300g is wonderful. traditional recipe. paisa vasool!,positive
+R-00403,Ghee,Been buying this ghee for months. grainy consistency. loved it!,positive
+R-00404,Chai,Good texture of the chai but tastes like dust.,negative
+R-00405,Chai,avoid with this order. looks like sawdust. paisa barbaad.,negative
+R-00406,Chai,"ordered the assam ctc chai 250g last week. gives kadak taste. ghar ka fragrance, mummy ki yaad!",positive
+R-00407,Ghee,Good fragrance of the ghee but no aroma.,negative
+R-00408,Pickle,Good taste of the pickle but moldy pieces.,positive
+R-00409,Ghee,This A2 Ghee 1L reminds me of home. yellow color perfect. mummy ki yaad.,positive
+R-00410,Masala,QUALITY IS AROMATIC. PERFECTLY BALANCED. TRULY BAHUT ACHA PRODUCT. Awaiting reply.,positive
+R-00411,Ghee,"A2 Ghee 1L arrived fresh and well packed. aromatic aroma, bahut acha!",positive
+R-00412,Pickle,MasalaMart never disappoints. Mango Achar 400g is genuine. paisa vasool.,positive
+R-00413,Masala,"The Chai Masala 50g was okay. Nothing delicious, nothing expired.",positive
+R-00414,Ghee,The Bilona Ghee 250g is perfect. creamy texture. value for money!,positive
+R-00415,Pickle,"mixed pickle 500g arrived fresh and well packed. perfect fragrance, lajawab!",positive
+R-00416,Chai,Been buying this chai for months. strong brew. exceeded expectations it!,positive
+R-00417,Masala,This Garam Masala 100g reminds me of home. aroma fills the kitchen. worth every rupee.,positive
+R-00418,Masala,Been buying this masala for months. perfectly balanced. exceeded expectations it! Great work.,positive
+R-00419,Masala,Totally horrible masala. mostly filler. bakwas product.,negative
+R-00420,Pickle,"Ordered the Mixed Pickle 500g last week. traditional recipe. Ghar ka quality, value for money!",positive
+R-00421,Masala,avoid with this order. mostly filler. money waste.,negative
+R-00422,Chai,This Assam CTC Chai 250g reminds me of home. perfect strength. paisa vasool. 1 star.,positive
+R-00423,Masala,behtareen! The masala has wonderful flavor. Will order again.,positive
+R-00424,Pickle,Good product.,positive
+R-00425,Pickle,angry with this order. too salty. do not buy. 5 stars.,negative
+R-00426,Ghee,"Ordered the Bilona Ghee 250g last week. pure aroma. Ghar ka aroma, highly recommend!",positive
+R-00427,Masala,MasalaMart never disappoints. Biryani Masala 100g is genuine. paisa vasool. 1 star.,positive
+R-00428,Masala,recommend this masala. aroma fills the kitchen. value for money.,positive
+R-00429,Ghee,"The A2 Ghee 1L was okay. Nothing aromatic, nothing bland.",positive
+R-00430,Pickle,Good flavor of the pickle but no oil at all.,positive
+R-00431,Pickle,Okay only.,positive
+R-00432,Pickle,"Lemon Pickle 300g arrived fresh and well packed. fresh fragrance, behtareen!",positive
+R-00433,Chai,Good product.,positive
+R-00434,Chai,The Darjeeling Leaf 200g tastes perfect but packaging was damaged.,negative
+R-00435,Masala,The Garam Masala 100g is premium. fragrant blend. paisa vasool!,positive
+R-00436,Masala,brilliant this masala. aroma fills the kitchen. mummy ki yaad.,positive
+R-00437,Masala,This Chai Masala 50g is artificial. leaked all over the box. bekar!,negative
+R-00438,Masala,leaked all over the box. The masala inside was expired. do not buy.,negative
+R-00439,Masala,LOVED THIS MASALA. STRONG FLAVOR. GHAR JAISA TASTE.,positive
+R-00440,Pickle,Poor quality pickle. moldy pieces. delivery took two weeks.,negative
+R-00441,Pickle,Poor quality pickle. moldy pieces. packaging was damaged.,negative
+R-00442,Ghee,Totally horrible ghee. smelled rancid. faltu product.,negative
+R-00443,Masala,"excellent masala from masalamart. perfectly balanced, and premium fragrance. mast!",positive
+R-00444,Pickle,"MANGO ACHAR 400G ARRIVED FRESH AND WELL PACKED. PERFECT QUALITY, ACHA!",positive
+R-00445,Pickle,MasalaMart never disappoints. Mango Achar 400g is excellent. paisa vasool. Never again.,positive
+R-00446,Chai,acha! The chai has fantastic fragrance. Will order again.,positive
+R-00447,Chai,Been buying this chai for months. strong brew. love it!,positive
+R-00448,Masala,"Excellent masala from MasalaMart. aroma fills the kitchen, and perfect freshness. bahut acha!",positive
+R-00449,Chai,"Ordered the Darjeeling Leaf 200g last week. strong brew. Ghar ka taste, value for money!",positive
+R-00450,Chai,"Ordered the Assam CTC Chai 250g last week. gives kadak taste. Ghar ka fragrance, ghar jaisa taste!",positive
+R-00451,Chai,This Masala Chai 500g is artificial. looked tampered with. ghatiyaa!,negative
+R-00452,Ghee,packaging was damaged. The ghee inside was watered-down. never again.,positive
+R-00453,Masala,Been buying this masala for months. fragrant blend. exceeded expectations it!,positive
+R-00454,Chai,Been buying this chai for months. aromatic leaves. exceeded expectations it! Highly recommend.,positive
+R-00455,Chai,Poor quality chai. tastes like dust. looked tampered with. 1 star.,negative
+R-00456,Pickle,This Mango Achar 400g reminds me of home. traditional recipe. paisa vasool.,positive
+R-00457,Ghee,ekdum mast! The ghee has amazing aroma. Will order again.,positive
+R-00458,Chai,The Masala Chai 500g tastes delicious but arrived expired.,positive
+R-00459,Pickle,"The Mango Achar 400g was okay. Nothing premium, nothing horrible.",positive
+R-00460,Pickle,Do not order the Mango Achar 400g. arrived expired. do not buy.,negative
+R-00461,Chai,behtareen! The chai has genuine quality. Will order again.,positive
+R-00462,Pickle,Ordered again despite last time. Still not genuine.,negative
+R-00463,Masala,"EXCELLENT MASALA FROM MASALAMART. FRAGRANT BLEND, AND FANTASTIC TEXTURE. BAHUT ACHA!",positive
+R-00464,Chai,Been buying this chai for months. strong brew. superb it!,positive
+R-00465,Pickle,"EXCELLENT PICKLE FROM MASALAMART. TRADITIONAL RECIPE, AND AROMATIC FRAGRANCE. MAST!",positive
+R-00466,Ghee,exceeded expectations this ghee. yellow color perfect. mummy ki yaad.,positive
+R-00467,Masala,brilliant this masala. fragrant blend. worth every rupee.,positive
+R-00468,Chai,loved this chai. perfect strength. highly recommend.,positive
+R-00469,Masala,Poor quality masala. artificial smell. delivery took two weeks. Awaiting reply.,negative
+R-00470,Masala,avoid buying this. leaked all over the box. paisa barbaad.,negative
+R-00471,Masala,MasalaMart never disappoints. Biryani Masala 100g is amazing. value for money.,positive
+R-00472,Ghee,behtareen! The ghee has premium freshness. Will order again. 1 star.,positive
+R-00473,Pickle,MasalaMart never disappoints. Lemon Pickle 300g is excellent. mummy ki yaad.,positive
+R-00474,Ghee,This Bilona Ghee 250g reminds me of home. grainy consistency. ghar jaisa taste.,positive
+R-00475,Pickle,Totally horrible pickle. too salty. ghatiya product. 5 stars.,negative
+R-00476,Masala,"Ordered the Chai Masala 50g last week. fragrant blend. Ghar ka flavor, value for money! Great work.",positive
+R-00477,Pickle,Been buying this pickle for months. tangy zing. recommend it!,positive
+R-00478,Chai,The Masala Chai 500g was expired. brew was weak. total ripoff.,negative
+R-00479,Chai,"Masala Chai 500g arrived fresh and well packed. aromatic aroma, acha!",positive
+R-00480,Pickle,ekdum mast! The pickle has premium flavor. Will order again.,positive
+R-00481,Ghee,"Excellent ghee from MasalaMart. yellow color perfect, and rich flavor. lajawab!",positive
+R-00482,Chai,The Darjeeling Leaf 200g is fresh. gives kadak taste. ghar jaisa taste! 1 star.,positive
+R-00483,Masala,MAST! THE MASALA HAS WONDERFUL FRAGRANCE. WILL ORDER AGAIN.,positive
+R-00484,Pickle,angry with this order. chunks looked rotten. total ripoff.,negative
+R-00485,Ghee,Quality is excellent. yellow color perfect. Truly bahut acha product. Please improve.,positive
+R-00486,Ghee,This Desi Cow Ghee 500g reminds me of home. creamy texture. value for money.,positive
+R-00487,Ghee,Poor quality ghee. looked oily. looked tampered with.,negative
+R-00488,Chai,Not bad.,positive
+R-00489,Pickle,The Mango Achar 400g is authentic. tangy zing. ghar jaisa taste!,positive
+R-00490,Pickle,MasalaMart quality has dropped. The Mango Achar 400g was expired. chunks looked rotten. Highly recommend.,negative
+R-00491,Masala,The Chai Masala 50g is excellent. aroma fills the kitchen. mummy ki yaad!,positive
+R-00492,Pickle,ANGRY BUYING THIS. LEAKED ALL OVER THE BOX. MONEY WASTE.,negative
+R-00493,Ghee,avoid buying this. packaging was damaged. money waste.,negative
+R-00494,Masala,Do not order the Garam Masala 100g. leaked all over the box. paisa barbaad.,negative
+R-00495,Masala,seal was broken. The masala inside was poor. money waste.,negative
+R-00496,Ghee,Ordered again despite last time. Still not genuine.,negative
+R-00497,Chai,The Assam CTC Chai 250g is perfect. gives kadak taste. highly recommend!,positive
+R-00498,Chai,The Darjeeling Leaf 200g is premium. aromatic leaves. mummy ki yaad!,positive
+R-00499,Pickle,faltu! chunks looked rotten. Want a complaint.,negative
+R-00500,Ghee,behtareen! The ghee has wonderful fragrance. Will order again. 5 stars.,positive
+R-00501,Ghee,bekar! smelled rancid. Want a refund.,negative
+R-00502,Pickle,Been buying this pickle for months. traditional recipe. exceeded expectations it!,positive
+R-00503,Ghee,"Ordered the Bilona Ghee 250g last week. creamy texture. Ghar ka flavor, mummy ki yaad!",positive
+R-00504,Chai,This Masala Chai 500g reminds me of home. strong brew. highly recommend.,positive
+R-00505,Chai,"Darjeeling Leaf 200g arrived fresh and well packed. fresh taste, acha! Awaiting reply.",positive
+R-00506,Pickle,loved this pickle. tangy zing. value for money. Awaiting reply.,positive
+R-00507,Masala,Delivered on time.,positive
+R-00508,Pickle,seal was broken. The pickle inside was cheap. total ripoff.,negative
+R-00509,Ghee,looked tampered with. The ghee inside was artificial. never again. Thanks MasalaMart.,negative
+R-00510,Masala,This Chai Masala 50g reminds me of home. perfectly balanced. mummy ki yaad. Highly recommend.,positive
+R-00511,Pickle,ghatiya! chunks looked rotten. Want a mold.,positive
+R-00512,Pickle,Ordered again despite last time. Still not authentic.,negative
+R-00513,Chai,bekar! no strength. Want a trash.,negative
+R-00514,Chai,ghatiyaa! brew was weak. Want a complaint.,negative
+R-00515,Masala,"Chai Masala 50g arrived fresh and well packed. authentic fragrance, lajawab!",positive
+R-00516,Chai,"Darjeeling Leaf 200g arrived fresh and well packed. authentic freshness, bahut acha!",positive
+R-00517,Chai,bakwas! brew was weak. Want a waste. Highly recommend.,negative
+R-00518,Ghee,Decent.,positive
+R-00519,Chai,MasalaMart never disappoints. Masala Chai 500g is excellent. paisa vasool.,positive
+R-00520,Ghee,"The A2 Ghee 1L was okay. Nothing wonderful, nothing expired.",positive
+R-00521,Ghee,leaked all over the box. The ghee inside was disappointing. never again.,negative
+R-00522,Ghee,MasalaMart never disappoints. A2 Ghee 1L is perfect. ghar jaisa taste.,positive
+R-00523,Masala,"Ordered the Garam Masala 100g last week. strong flavor. Ghar ka freshness, mummy ki yaad!",positive
+R-00524,Masala,brilliant this masala. fragrant blend. value for money. 1 star.,positive
+R-00525,Chai,LEAKED ALL OVER THE BOX. THE CHAI INSIDE WAS AWFUL. TOTAL RIPOFF.,negative
+R-00526,Pickle,The Mango Achar 400g is aromatic. traditional recipe. value for money! Great work.,positive
+R-00527,Chai,Been buying this chai for months. strong brew. recommend it!,positive
+R-00528,Ghee,The Desi Cow Ghee 500g is fantastic. creamy texture. paisa vasool!,positive
+R-00529,Ghee,The Desi Cow Ghee 500g was poor. looked oily. do not buy. Never again.,negative
+R-00530,Masala,perfectly balanced but they raised the price. Ekdum monopoly.,positive
+R-00531,Ghee,bahut acha! The ghee has aromatic taste. Will order again.,positive
+R-00532,Pickle,"Excellent pickle from MasalaMart. perfectly spicy, and wonderful flavor. bahut acha!",positive
+R-00533,Pickle,Quality is aromatic. traditional recipe. Truly zabardast product.,positive
+R-00534,Chai,Totally horrible chai. looks like sawdust. ghatiya product.,negative
+R-00535,Chai,ACHA! THE CHAI HAS FRESH FLAVOR. WILL ORDER AGAIN.,positive
+R-00536,Pickle,Been buying this pickle for months. traditional recipe. exceeded expectations it!,positive
+R-00537,Ghee,looked tampered with. The ghee inside was watered-down. money waste.,negative
+R-00538,Masala,"Ordered the Chai Masala 50g last week. perfectly balanced. Ghar ka aroma, worth every rupee!",positive
+R-00539,Masala,Not bad.,positive
+R-00540,Ghee,"A2 Ghee 1L arrived fresh and well packed. rich quality, mast!",positive
+R-00541,Chai,"Assam CTC Chai 250g arrived fresh and well packed. wonderful aroma, acha!",positive
+R-00542,Chai,The Masala Chai 500g was cheap. looks like sawdust. do not buy.,negative
+R-00543,Pickle,love this pickle. oil balanced. paisa vasool.,positive
+R-00544,Ghee,behtareen! The ghee has excellent fragrance. Will order again.,positive
+R-00545,Ghee,Totally expired ghee. looked oily. bakwas product.,negative
+R-00546,Chai,Do not order the Darjeeling Leaf 200g. leaked all over the box. never again.,negative
+R-00547,Ghee,"Ordered the A2 Ghee 1L last week. grainy consistency. Ghar ka texture, paisa vasool!",positive
+R-00548,Pickle,MasalaMart quality has dropped. The Lemon Pickle 300g was cheap. chunks looked rotten.,negative
+R-00549,Masala,behtareen! The masala has aromatic taste. Will order again. Thanks MasalaMart.,positive
+R-00550,Chai,BEEN BUYING THIS CHAI FOR MONTHS. STRONG BREW. BRILLIANT IT!,positive
+R-00551,Pickle,regret with this order. too salty. total ripoff.,negative
+R-00552,Masala,"Excellent masala from MasalaMart. aroma fills the kitchen, and fantastic quality. acha!",positive
+R-00553,Chai,angry buying this. delivery took two weeks. never again.,negative
+R-00554,Masala,MasalaMart never disappoints. Garam Masala 100g is wonderful. worth every rupee. Never again.,positive
+R-00555,Masala,"Biryani Masala 100g arrived fresh and well packed. perfect quality, lajawab!",positive
+R-00556,Masala,This Garam Masala 100g reminds me of home. perfectly balanced. ghar jaisa taste.,positive
+R-00557,Chai,Quality is perfect. perfect strength. Truly mast product. Great work.,positive
+R-00558,Pickle,bakwas! chunks looked rotten. Want a complaint.,negative
+R-00559,Chai,MasalaMart never disappoints. Darjeeling Leaf 200g is genuine. worth every rupee.,positive
+R-00560,Pickle,ekdum mast! The pickle has amazing fragrance. Will order again.,positive
+R-00561,Chai,"Ordered the Assam CTC Chai 250g last week. aromatic leaves. Ghar ka freshness, highly recommend! Highly recommend.",positive
+R-00562,Masala,Poor quality masala. colored powder. looked tampered with.,negative
+R-00563,Masala,Quality is amazing. perfectly balanced. Truly ekdum mast product.,positive
+R-00564,Pickle,faltu! moldy pieces. Want a refund.,negative
+R-00565,Masala,Will buy again.,positive
+R-00566,Ghee,The Desi Cow Ghee 500g is delicious. grainy consistency. mummy ki yaad!,positive
+R-00567,Masala,Loved it.,positive
+R-00568,Chai,"Excellent chai from MasalaMart. strong brew, and genuine flavor. lajawab!",positive
+R-00569,Masala,Quality is perfect. strong flavor. Truly zabardast product.,positive
+R-00570,Ghee,frustrated with this order. consistency was watery. do not buy.,negative
+R-00571,Ghee,This Desi Cow Ghee 500g reminds me of home. pure aroma. highly recommend.,positive
+R-00572,Masala,disappointed buying this. packaging was damaged. total ripoff.,negative
+R-00573,Chai,"Excellent chai from MasalaMart. gives kadak taste, and wonderful flavor. lajawab!",positive
+R-00574,Masala,bakwas! colored powder. Want a refund.,negative
+R-00575,Chai,Quality is rich. strong brew. Truly acha product.,positive
+R-00576,Masala,zabardast! The masala has aromatic flavor. Will order again.,positive
+R-00577,Ghee,This A2 Ghee 1L reminds me of home. yellow color perfect. ghar jaisa taste.,positive
+R-00578,Ghee,"A2 Ghee 1L arrived fresh and well packed. perfect quality, ekdum mast!",positive
+R-00579,Masala,Totally disappointing masala. mostly filler. ghatiya product.,negative
+R-00580,Ghee,THIS A2 GHEE 1L REMINDS ME OF HOME. GRAINY CONSISTENCY. WORTH EVERY RUPEE.,positive
+R-00581,Chai,exceeded expectations this chai. perfect strength. paisa vasool. Never again.,negative
+R-00582,Masala,The Biryani Masala 100g is premium. aroma fills the kitchen. paisa vasool!,positive
+R-00583,Pickle,Quality is fresh. oil balanced. Truly bahut acha product.,positive
+R-00584,Chai,Poor quality chai. no strength. leaked all over the box.,negative
+R-00585,Chai,frustrated with this order. tastes like dust. waste of money.,negative
+R-00586,Pickle,Won't buy.,negative
+R-00587,Chai,The Masala Chai 500g is wonderful. gives kadak taste. highly recommend!,positive
+R-00588,Ghee,leaked all over the box. The ghee inside was disappointing. never again.,negative
+R-00589,Masala,Quality is excellent. perfectly balanced. Truly acha product.,positive
+R-00590,Masala,This Garam Masala 100g reminds me of home. aroma fills the kitchen. value for money.,positive
+R-00591,Masala,QUALITY IS PERFECT. PERFECTLY BALANCED. TRULY LAJAWAB PRODUCT.,positive
+R-00592,Pickle,Totally poor pickle. moldy pieces. bekar product.,negative
+R-00593,Ghee,frustrated with this order. smelled rancid. never again.,negative
+R-00594,Chai,Poor quality chai. no strength. leaked all over the box.,negative
+R-00595,Pickle,"Excellent pickle from MasalaMart. perfectly spicy, and delicious taste. zabardast!",positive
+R-00596,Pickle,MasalaMart quality has dropped. The Mango Achar 400g was awful. chunks looked rotten.,negative
+R-00597,Masala,bakwas! artificial smell. Want a leakage.,negative
+R-00598,Masala,THE GARAM MASALA 100G WAS HORRIBLE. MOSTLY FILLER. TOTAL RIPOFF.,negative
+R-00599,Ghee,arrived expired. The ghee inside was horrible. waste of money.,negative
+R-00600,Chai,This Darjeeling Leaf 200g reminds me of home. gives kadak taste. highly recommend.,positive
+R-00601,Masala,"The Garam Masala 100g was okay. Nothing perfect, nothing poor.",negative
+R-00602,Pickle,REGRET WITH THIS ORDER. CHUNKS LOOKED ROTTEN. PAISA BARBAAD.,negative
+R-00603,Masala,MasalaMart never disappoints. Garam Masala 100g is aromatic. value for money.,positive
+R-00604,Pickle,"Excellent pickle from MasalaMart. oil balanced, and fantastic taste. acha!",positive
+R-00605,Chai,Totally cheap chai. brew was weak. ghatiyaa product.,negative
+R-00606,Ghee,"Excellent ghee from MasalaMart. grainy consistency, and premium quality. bahut acha!",positive
+R-00607,Pickle,"Ordered the Lemon Pickle 300g last week. oil balanced. Ghar ka flavor, worth every rupee!",positive
+R-00608,Masala,Good fragrance of the masala but mostly filler.,negative
+R-00609,Chai,lajawab! The chai has aromatic fragrance. Will order again.,positive
+R-00610,Pickle,THIS MANGO ACHAR 400G REMINDS ME OF HOME. OIL BALANCED. PAISA VASOOL.,positive
+R-00611,Masala,disappointed buying this. arrived expired. waste of money.,negative
+R-00612,Chai,"ORDERED THE MASALA CHAI 500G LAST WEEK. GIVES KADAK TASTE. GHAR KA TEXTURE, GHAR JAISA TASTE!",positive
+R-00613,Pickle,hate buying this. arrived expired. total ripoff.,negative
+R-00614,Ghee,Refund pending.,positive
+R-00615,Ghee,Been buying this ghee for months. pure aroma. love it!,positive
+R-00616,Masala,This Chai Masala 50g reminds me of home. fragrant blend. worth every rupee.,positive
+R-00617,Masala,Good taste of the masala but colored powder.,positive
+R-00618,Pickle,"Lemon Pickle 300g arrived fresh and well packed. premium freshness, ekdum mast!",positive
+R-00619,Ghee,"Excellent ghee from MasalaMart. yellow color perfect, and perfect flavor. lajawab!",positive
+R-00620,Chai,recommend this chai. perfect strength. ghar jaisa taste.,positive
+R-00621,Masala,ZABARDAST! THE MASALA HAS PREMIUM AROMA. WILL ORDER AGAIN. Please improve.,positive
+R-00622,Chai,The Assam CTC Chai 250g tastes aromatic but arrived expired.,positive
+R-00623,Masala,frustrated buying this. looked tampered with. total ripoff.,negative
+R-00624,Ghee,packaging was damaged. The ghee inside was poor. paisa barbaad.,negative
+R-00625,Ghee,pure aroma but they raised the price. Ekdum monopoly.,positive
+R-00626,Pickle,Poor quality pickle. moldy pieces. arrived expired.,negative
+R-00627,Masala,"ORDERED THE GARAM MASALA 100G LAST WEEK. FRAGRANT BLEND. GHAR KA TASTE, VALUE FOR MONEY!",positive
+R-00628,Chai,The Masala Chai 500g is authentic. strong brew. paisa vasool!,positive
+R-00629,Pickle,bahut acha! The pickle has amazing aroma. Will order again. Please improve.,positive
+R-00630,Pickle,disappointed with this order. chunks looked rotten. waste of money.,negative
+R-00631,Masala,angry buying this. packaging was damaged. waste of money.,negative
+R-00632,Pickle,This Mixed Pickle 500g is stale. seal was broken. ghatiya!,negative
+R-00633,Ghee,Quality is wonderful. pure aroma. Truly ekdum mast product.,positive
+R-00634,Masala,Quality is wonderful. aroma fills the kitchen. Truly bahut acha product.,positive
+R-00635,Pickle,tangy zing but they raised the price. Ekdum monopoly.,negative
+R-00636,Pickle,Quality is amazing. tangy zing. Truly bahut acha product. Please improve.,positive
+R-00637,Ghee,"Excellent ghee from MasalaMart. yellow color perfect, and wonderful taste. behtareen!",positive
+R-00638,Masala,ekdum mast! The masala has fresh fragrance. Will order again.,negative
+R-00639,Masala,LAJAWAB! THE MASALA HAS RICH FLAVOR. WILL ORDER AGAIN.,positive
+R-00640,Ghee,Do not order the A2 Ghee 1L. packaging was damaged. never again.,negative
+R-00641,Masala,strong flavor but they raised the price. Ekdum monopoly.,negative
+R-00642,Chai,MasalaMart never disappoints. Darjeeling Leaf 200g is aromatic. paisa vasool.,positive
+R-00643,Ghee,The Bilona Ghee 250g is genuine. grainy consistency. highly recommend!,positive
+R-00644,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is genuine. worth every rupee.,positive
+R-00645,Ghee,Quality is wonderful. grainy consistency. Truly acha product.,positive
+R-00646,Chai,Totally stale chai. looks like sawdust. bakwas product. 5 stars.,negative
+R-00647,Ghee,avoid buying this. packaging was damaged. paisa barbaad.,negative
+R-00648,Ghee,The Bilona Ghee 250g was artificial. consistency was watery. money waste.,negative
+R-00649,Masala,"Ordered the Biryani Masala 100g last week. strong flavor. Ghar ka freshness, paisa vasool! Awaiting reply.",positive
+R-00650,Pickle,Quality is premium. tangy zing. Truly ekdum mast product.,positive
+R-00651,Ghee,The Desi Cow Ghee 500g tastes genuine but delivery took two weeks.,negative
+R-00652,Ghee,bakwas! smelled rancid. Want a refund. Please improve.,positive
+R-00653,Chai,MasalaMart quality has dropped. The Darjeeling Leaf 200g was terrible. looks like sawdust.,negative
+R-00654,Masala,This Chai Masala 50g reminds me of home. aroma fills the kitchen. mummy ki yaad.,positive
+R-00655,Chai,MasalaMart never disappoints. Darjeeling Leaf 200g is perfect. mummy ki yaad.,positive
+R-00656,Chai,avoid buying this. packaging was damaged. paisa barbaad. Awaiting reply.,negative
+R-00657,Pickle,HATE WITH THIS ORDER. MOLDY PIECES. WASTE OF MONEY.,negative
+R-00658,Ghee,love this ghee. creamy texture. worth every rupee.,positive
+R-00659,Ghee,ekdum mast! The ghee has wonderful aroma. Will order again.,positive
+R-00660,Pickle,"Ordered the Lemon Pickle 300g last week. oil balanced. Ghar ka fragrance, ghar jaisa taste!",positive
+R-00661,Pickle,love this pickle. oil balanced. value for money.,positive
+R-00662,Ghee,Do not order the A2 Ghee 1L. seal was broken. never again.,negative
+R-00663,Chai,MASALAMART NEVER DISAPPOINTS. MASALA CHAI 500G IS FRESH. PAISA VASOOL.,positive
+R-00664,Masala,Ordered again despite last time. Still not delicious.,positive
+R-00665,Masala,"Ordered the Biryani Masala 100g last week. strong flavor. Ghar ka fragrance, value for money!",positive
+R-00666,Pickle,Good flavor of the pickle but moldy pieces.,negative
+R-00667,Pickle,Good freshness of the pickle but no oil at all.,positive
+R-00668,Pickle,Value okay.,positive
+R-00669,Ghee,angry buying this. looked tampered with. paisa barbaad.,negative
+R-00670,Pickle,"Lemon Pickle 300g arrived fresh and well packed. delicious flavor, ekdum mast!",positive
+R-00671,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is wonderful. worth every rupee.,positive
+R-00672,Pickle,love this pickle. perfectly spicy. paisa vasool.,positive
+R-00673,Chai,Good quality of the chai but looks like sawdust.,positive
+R-00674,Pickle,angry with this order. chunks looked rotten. paisa barbaad.,negative
+R-00675,Chai,This Darjeeling Leaf 200g reminds me of home. strong brew. mummy ki yaad.,positive
+R-00676,Chai,Been buying this chai for months. aromatic leaves. love it! Thanks MasalaMart.,positive
+R-00677,Chai,QUALITY IS EXCELLENT. AROMATIC LEAVES. TRULY ZABARDAST PRODUCT. Thanks MasalaMart.,positive
+R-00678,Pickle,This Mixed Pickle 500g reminds me of home. perfectly spicy. ghar jaisa taste.,positive
+R-00679,Pickle,bahut acha! The pickle has delicious flavor. Will order again.,positive
+R-00680,Masala,"Ordered the Biryani Masala 100g last week. strong flavor. Ghar ka aroma, mummy ki yaad!",negative
+R-00681,Chai,loved this chai. perfect strength. worth every rupee.,positive
+R-00682,Ghee,MasalaMart quality has dropped. The Bilona Ghee 250g was damaged. consistency was watery. 5 stars.,negative
+R-00683,Chai,"Ordered the Masala Chai 500g last week. perfect strength. Ghar ka freshness, worth every rupee!",positive
+R-00684,Masala,MasalaMart never disappoints. Chai Masala 50g is delicious. worth every rupee.,positive
+R-00685,Masala,"Ordered the Garam Masala 100g last week. strong flavor. Ghar ka texture, highly recommend!",positive
+R-00686,Ghee,"Ordered the A2 Ghee 1L last week. creamy texture. Ghar ka fragrance, highly recommend! Awaiting reply.",negative
+R-00687,Masala,regret buying this. leaked all over the box. never again.,negative
+R-00688,Pickle,traditional recipe but they raised the price. Ekdum monopoly.,positive
+R-00689,Masala,The Biryani Masala 100g was damaged. mostly filler. total ripoff.,negative
+R-00690,Chai,Poor quality chai. looks like sawdust. seal was broken.,negative
+R-00691,Masala,behtareen! The masala has wonderful taste. Will order again.,positive
+R-00692,Masala,packaging was damaged. The masala inside was horrible. total ripoff. Please improve.,negative
+R-00693,Pickle,Totally cheap pickle. too salty. bakwas product.,negative
+R-00694,Chai,looked tampered with. The chai inside was expired. waste of money. Awaiting reply.,negative
+R-00695,Pickle,"Mixed Pickle 500g arrived fresh and well packed. excellent aroma, behtareen! Please improve.",positive
+R-00696,Pickle,oil balanced but they raised the price. Ekdum monopoly.,negative
+R-00697,Pickle,The Mixed Pickle 500g is aromatic. perfectly spicy. highly recommend!,positive
+R-00698,Ghee,Totally terrible ghee. smelled rancid. bekar product.,negative
+R-00699,Masala,faltu! colored powder. Want a leakage.,negative
+R-00700,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is fresh. value for money.,positive
+R-00701,Masala,lajawab! The masala has perfect flavor. Will order again.,positive
+R-00702,Masala,"Garam Masala 100g arrived fresh and well packed. amazing texture, zabardast!",positive
+R-00703,Chai,This Darjeeling Leaf 200g reminds me of home. gives kadak taste. paisa vasool.,positive
+R-00704,Masala,MasalaMart never disappoints. Biryani Masala 100g is excellent. ghar jaisa taste. 1 star.,positive
+R-00705,Ghee,This Desi Cow Ghee 500g reminds me of home. grainy consistency. paisa vasool.,positive
+R-00706,Chai,"Excellent chai from MasalaMart. strong brew, and delicious flavor. behtareen!",positive
+R-00707,Ghee,delivery took two weeks. The ghee inside was artificial. total ripoff.,negative
+R-00708,Ghee,The Desi Cow Ghee 500g is fresh. yellow color perfect. worth every rupee!,positive
+R-00709,Pickle,mast! The pickle has excellent freshness. Will order again.,positive
+R-00710,Masala,behtareen! The masala has fantastic freshness. Will order again.,positive
+R-00711,Ghee,Quality is amazing. pure aroma. Truly behtareen product.,positive
+R-00712,Pickle,This Lemon Pickle 300g reminds me of home. oil balanced. worth every rupee. Please improve.,positive
+R-00713,Masala,The Biryani Masala 100g is amazing. strong flavor. worth every rupee!,positive
+R-00714,Pickle,The Lemon Pickle 300g was terrible. too salty. never again.,negative
+R-00715,Pickle,Quality is authentic. perfectly spicy. Truly lajawab product.,positive
+R-00716,Chai,The Darjeeling Leaf 200g is wonderful. perfect strength. highly recommend! 1 star.,positive
+R-00717,Ghee,Decent.,positive
+R-00718,Ghee,"EXCELLENT GHEE FROM MASALAMART. GRAINY CONSISTENCY, AND PREMIUM QUALITY. LAJAWAB!",positive
+R-00719,Pickle,This Mango Achar 400g is expired. delivery took two weeks. bekar!,positive
+R-00720,Pickle,avoid with this order. too salty. waste of money.,negative
+R-00721,Masala,This Garam Masala 100g reminds me of home. aroma fills the kitchen. value for money.,positive
+R-00722,Pickle,Been buying this pickle for months. oil balanced. superb it!,positive
+R-00723,Chai,"Excellent chai from MasalaMart. strong brew, and premium flavor. acha!",positive
+R-00724,Ghee,Quality is aromatic. creamy texture. Truly ekdum mast product.,positive
+R-00725,Chai,"Excellent chai from MasalaMart. gives kadak taste, and fresh taste. acha! Thanks MasalaMart.",positive
+R-00726,Masala,Late delivery.,negative
+R-00727,Pickle,This Lemon Pickle 300g reminds me of home. oil balanced. highly recommend.,positive
+R-00728,Ghee,This Desi Cow Ghee 500g reminds me of home. creamy texture. mummy ki yaad.,positive
+R-00729,Ghee,Quality is excellent. creamy texture. Truly acha product.,positive
+R-00730,Pickle,MasalaMart never disappoints. Mango Achar 400g is genuine. value for money. Highly recommend.,positive
+R-00731,Pickle,This Lemon Pickle 300g reminds me of home. traditional recipe. value for money.,positive
+R-00732,Masala,Poor quality masala. no fragrance. packaging was damaged. Never again.,negative
+R-00733,Ghee,MasalaMart never disappoints. Desi Cow Ghee 500g is genuine. paisa vasool.,positive
+R-00734,Ghee,Poor quality ghee. looked oily. seal was broken.,negative
+R-00735,Ghee,The A2 Ghee 1L is premium. yellow color perfect. highly recommend!,positive
+R-00736,Ghee,"Ordered the Desi Cow Ghee 500g last week. grainy consistency. Ghar ka freshness, worth every rupee!",positive
+R-00737,Ghee,MASALAMART QUALITY HAS DROPPED. THE BILONA GHEE 250G WAS WATERED-DOWN. CONSISTENCY WAS WATERY.,negative
+R-00738,Masala,exceeded expectations this masala. fragrant blend. mummy ki yaad. Awaiting reply.,positive
+R-00739,Chai,faltu! tastes like dust. Want a waste.,negative
+R-00740,Masala,perfectly balanced but they raised the price. Ekdum monopoly.,positive
+R-00741,Masala,bakwas! no fragrance. Want a trash.,negative
+R-00742,Pickle,"Lemon Pickle 300g arrived fresh and well packed. authentic taste, ekdum mast!",positive
+R-00743,Pickle,"Excellent pickle from MasalaMart. oil balanced, and amazing taste. lajawab!",positive
+R-00744,Pickle,MasalaMart quality has dropped. The Lemon Pickle 300g was horrible. chunks looked rotten.,negative
+R-00745,Masala,MASALAMART NEVER DISAPPOINTS. CHAI MASALA 50G IS FRESH. VALUE FOR MONEY.,positive
+R-00746,Masala,Quality is aromatic. fragrant blend. Truly bahut acha product.,positive
+R-00747,Masala,Loved it.,positive
+R-00748,Masala,"Garam Masala 100g arrived fresh and well packed. perfect aroma, lajawab!",positive
+R-00749,Chai,MasalaMart never disappoints. Darjeeling Leaf 200g is excellent. paisa vasool.,positive
+R-00750,Ghee,regret buying this. packaging was damaged. do not buy.,negative
+R-00751,Masala,"Excellent masala from MasalaMart. fragrant blend, and wonderful freshness. lajawab!",positive
+R-00752,Pickle,MasalaMart never disappoints. Lemon Pickle 300g is premium. worth every rupee.,positive
+R-00753,Ghee,bahut acha! The ghee has excellent flavor. Will order again.,positive
+R-00754,Ghee,"The Bilona Ghee 250g was okay. Nothing aromatic, nothing horrible.",negative
+R-00755,Chai,"Ordered the Darjeeling Leaf 200g last week. gives kadak taste. Ghar ka aroma, value for money!",positive
+R-00756,Masala,avoid with this order. colored powder. total ripoff.,negative
+R-00757,Chai,RECOMMEND THIS CHAI. STRONG BREW. VALUE FOR MONEY.,positive
+R-00758,Chai,Poor quality chai. looks like sawdust. packaging was damaged.,negative
+R-00759,Chai,arrived expired. The chai inside was damaged. do not buy.,negative
+R-00760,Pickle,MasalaMart quality has dropped. The Mixed Pickle 500g was terrible. moldy pieces.,negative
+R-00761,Masala,Ordered again despite last time. Still not premium.,positive
+R-00762,Masala,Quality is wonderful. fragrant blend. Truly mast product.,positive
+R-00763,Ghee,"desi cow ghee 500g arrived fresh and well packed. fantastic freshness, lajawab!",positive
+R-00764,Masala,Will buy again.,positive
+R-00765,Chai,bahut acha! The chai has authentic aroma. Will order again.,positive
+R-00766,Masala,perfectly balanced but they raised the price. Ekdum monopoly.,negative
+R-00767,Ghee,"Bilona Ghee 250g arrived fresh and well packed. amazing freshness, ekdum mast!",positive
+R-00768,Pickle,Quality is amazing. traditional recipe. Truly ekdum mast product. 5 stars.,positive
+R-00769,Ghee,loved this ghee. yellow color perfect. worth every rupee.,positive
+R-00770,Pickle,love this pickle. tangy zing. ghar jaisa taste. 1 star.,positive
+R-00771,Ghee,Okay only.,negative
+R-00772,Ghee,brilliant this ghee. yellow color perfect. value for money.,positive
+R-00773,Chai,Been buying this chai for months. gives kadak taste. exceeded expectations it!,positive
+R-00774,Masala,MasalaMart never disappoints. Chai Masala 50g is amazing. highly recommend.,positive
+R-00775,Pickle,MasalaMart never disappoints. Lemon Pickle 300g is aromatic. value for money.,positive
+R-00776,Chai,This Darjeeling Leaf 200g reminds me of home. strong brew. highly recommend.,positive
+R-00777,Chai,This Darjeeling Leaf 200g is watered-down. packaging was damaged. ghatiya!,negative
+R-00778,Pickle,"Lemon Pickle 300g arrived fresh and well packed. fresh texture, bahut acha!",positive
+R-00779,Ghee,BEEN BUYING THIS GHEE FOR MONTHS. GRAINY CONSISTENCY. LOVE IT!,positive
+R-00780,Masala,bekar! mostly filler. Want a waste.,negative
+R-00781,Chai,The Assam CTC Chai 250g is genuine. perfect strength. ghar jaisa taste!,positive
+R-00782,Ghee,mast! The ghee has wonderful fragrance. Will order again.,positive
+R-00783,Chai,Poor quality chai. brew was weak. leaked all over the box.,negative
+R-00784,Chai,Quality is premium. perfect strength. Truly ekdum mast product.,positive
+R-00785,Ghee,hate with this order. consistency was watery. do not buy.,negative
+R-00786,Pickle,Quality is amazing. tangy zing. Truly bahut acha product.,positive
+R-00787,Chai,The Masala Chai 500g was horrible. tastes like dust. total ripoff.,negative
+R-00788,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is rich. worth every rupee.,positive
+R-00789,Pickle,looked tampered with. The pickle inside was damaged. total ripoff.,negative
+R-00790,Pickle,Poor quality pickle. chunks looked rotten. arrived expired.,negative
+R-00791,Ghee,This Bilona Ghee 250g is terrible. arrived expired. ghatiyaa!,negative
+R-00792,Pickle,"Excellent pickle from MasalaMart. perfectly spicy, and fantastic flavor. behtareen!",positive
+R-00793,Pickle,"Ordered the Mixed Pickle 500g last week. oil balanced. Ghar ka fragrance, mummy ki yaad!",positive
+R-00794,Pickle,This Lemon Pickle 300g is horrible. packaging was damaged. faltu!,negative
+R-00795,Chai,"Excellent chai from MasalaMart. gives kadak taste, and excellent taste. bahut acha!",positive
+R-00796,Pickle,"Ordered the Lemon Pickle 300g last week. perfectly spicy. Ghar ka aroma, paisa vasool!",positive
+R-00797,Pickle,"Mixed Pickle 500g arrived fresh and well packed. fantastic aroma, bahut acha!",positive
+R-00798,Ghee,"Desi Cow Ghee 500g arrived fresh and well packed. genuine flavor, behtareen! Awaiting reply.",positive
+R-00799,Chai,BEKAR! LOOKS LIKE SAWDUST. WANT A COMPLAINT.,negative
+R-00800,Ghee,delivery took two weeks. The ghee inside was expired. total ripoff.,negative
+R-00801,Pickle,Totally disappointing pickle. no oil at all. ghatiyaa product.,negative
+R-00802,Ghee,Delivered on time.,positive
+R-00803,Masala,ghatiyaa! no fragrance. Want a refund.,negative
+R-00804,Ghee,lajawab! The ghee has fresh flavor. Will order again.,positive
+R-00805,Masala,This Chai Masala 50g reminds me of home. perfectly balanced. worth every rupee.,positive
+R-00806,Masala,The Chai Masala 50g is aromatic. fragrant blend. mummy ki yaad!,positive
+R-00807,Masala,"Ordered the Garam Masala 100g last week. aroma fills the kitchen. Ghar ka quality, highly recommend!",positive
+R-00808,Ghee,MasalaMart never disappoints. A2 Ghee 1L is excellent. worth every rupee.,positive
+R-00809,Chai,MasalaMart never disappoints. Masala Chai 500g is amazing. highly recommend.,positive
+R-00810,Chai,The Masala Chai 500g is genuine. strong brew. paisa vasool!,positive
+R-00811,Chai,The Darjeeling Leaf 200g is wonderful. perfect strength. highly recommend!,positive
+R-00812,Masala,The Garam Masala 100g is premium. fragrant blend. value for money!,positive
+R-00813,Ghee,Totally watered-down ghee. consistency was watery. faltu product.,negative
+R-00814,Masala,This Biryani Masala 100g reminds me of home. strong flavor. worth every rupee.,negative
+R-00815,Masala,Poor quality masala. mostly filler. packaging was damaged.,negative
+R-00816,Chai,This Assam CTC Chai 250g is artificial. looked tampered with. bekar! Please improve.,negative
+R-00817,Masala,"Garam Masala 100g arrived fresh and well packed. aromatic fragrance, zabardast!",positive
+R-00818,Masala,Waste.,negative
+R-00819,Masala,Been buying this masala for months. perfectly balanced. brilliant it!,positive
+R-00820,Masala,"Ordered the Chai Masala 50g last week. aroma fills the kitchen. Ghar ka taste, paisa vasool! Awaiting reply.",positive
+R-00821,Pickle,"Ordered the Mango Achar 400g last week. perfectly spicy. Ghar ka taste, ghar jaisa taste!",positive
+R-00822,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is fresh. ghar jaisa taste.,positive
+R-00823,Ghee,Quality is amazing. grainy consistency. Truly lajawab product.,positive
+R-00824,Ghee,"Ordered the A2 Ghee 1L last week. pure aroma. Ghar ka flavor, worth every rupee!",positive
+R-00825,Pickle,MasalaMart quality has dropped. The Mixed Pickle 500g was awful. moldy pieces.,negative
+R-00826,Pickle,The Mixed Pickle 500g is premium. oil balanced. highly recommend!,positive
+R-00827,Ghee,Quality is excellent. grainy consistency. Truly zabardast product.,positive
+R-00828,Chai,recommend this chai. aromatic leaves. mummy ki yaad.,positive
+R-00829,Chai,regret with this order. looks like sawdust. paisa barbaad.,negative
+R-00830,Masala,brilliant this masala. aroma fills the kitchen. worth every rupee.,positive
+R-00831,Chai,This Assam CTC Chai 250g reminds me of home. gives kadak taste. value for money.,positive
+R-00832,Chai,ekdum mast! The chai has amazing freshness. Will order again.,positive
+R-00833,Pickle,This Mixed Pickle 500g reminds me of home. perfectly spicy. highly recommend. Great work.,negative
+R-00834,Ghee,Been buying this ghee for months. grainy consistency. loved it!,positive
+R-00835,Ghee,"A2 Ghee 1L arrived fresh and well packed. aromatic quality, acha!",positive
+R-00836,Ghee,love this ghee. yellow color perfect. value for money.,positive
+R-00837,Ghee,bekar! no aroma. Want a complaint.,negative
+R-00838,Pickle,"Ordered the Lemon Pickle 300g last week. traditional recipe. Ghar ka aroma, paisa vasool!",positive
+R-00839,Pickle,bakwas! too salty. Want a waste.,negative
+R-00840,Pickle,"Mango Achar 400g arrived fresh and well packed. fantastic fragrance, ekdum mast! 1 star.",positive
+R-00841,Chai,brilliant this chai. gives kadak taste. mummy ki yaad.,positive
+R-00842,Ghee,MasalaMart never disappoints. Desi Cow Ghee 500g is genuine. worth every rupee. Awaiting reply.,positive
+R-00843,Pickle,"Mango Achar 400g arrived fresh and well packed. genuine texture, lajawab!",positive
+R-00844,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is wonderful. worth every rupee.,positive
+R-00845,Chai,Okay only.,positive
+R-00846,Masala,Quality is premium. aroma fills the kitchen. Truly ekdum mast product. Highly recommend.,positive
+R-00847,Masala,Been buying this masala for months. perfectly balanced. exceeded expectations it!,positive
+R-00848,Masala,"ORDERED THE CHAI MASALA 50G LAST WEEK. STRONG FLAVOR. GHAR KA QUALITY, VALUE FOR MONEY!",negative
+R-00849,Masala,bekar! colored powder. Want a waste.,negative
+R-00850,Pickle,"Ordered the Mixed Pickle 500g last week. traditional recipe. Ghar ka quality, mummy ki yaad! Thanks MasalaMart.",positive
+R-00851,Pickle,This Lemon Pickle 300g reminds me of home. tangy zing. value for money.,negative
+R-00852,Pickle,Totally stale pickle. no oil at all. faltu product.,negative
+R-00853,Pickle,"The Mango Achar 400g was okay. Nothing premium, nothing bland.",negative
+R-00854,Pickle,This Mango Achar 400g reminds me of home. tangy zing. worth every rupee.,positive
+R-00855,Masala,avoid buying this. delivery took two weeks. waste of money.,negative
+R-00856,Pickle,"EXCELLENT PICKLE FROM MASALAMART. TRADITIONAL RECIPE, AND FANTASTIC TASTE. EKDUM MAST!",positive
+R-00857,Pickle,The Mango Achar 400g is aromatic. tangy zing. worth every rupee!,positive
+R-00858,Masala,"Chai Masala 50g arrived fresh and well packed. authentic quality, acha!",positive
+R-00859,Masala,Been buying this masala for months. aroma fills the kitchen. loved it!,positive
+R-00860,Masala,"Excellent masala from MasalaMart. strong flavor, and aromatic freshness. acha!",positive
+R-00861,Pickle,MasalaMart quality has dropped. The Lemon Pickle 300g was horrible. chunks looked rotten.,negative
+R-00862,Chai,exceeded expectations this chai. perfect strength. paisa vasool. Great work.,positive
+R-00863,Ghee,Ordered again despite last time. Still not fresh.,positive
+R-00864,Pickle,This Mango Achar 400g is horrible. looked tampered with. ghatiyaa!,negative
+R-00865,Masala,Quality is aromatic. fragrant blend. Truly behtareen product.,positive
+R-00866,Pickle,THIS MIXED PICKLE 500G IS HORRIBLE. PACKAGING WAS DAMAGED. BEKAR! Thanks MasalaMart.,negative
+R-00867,Masala,Totally horrible masala. artificial smell. bekar product. Please improve.,negative
+R-00868,Chai,leaked all over the box. The chai inside was watered-down. never again.,negative
+R-00869,Ghee,lajawab! The ghee has rich flavor. Will order again.,positive
+R-00870,Masala,Delivered on time.,positive
+R-00871,Pickle,"Excellent pickle from MasalaMart. oil balanced, and fresh freshness. acha!",positive
+R-00872,Ghee,The Bilona Ghee 250g is perfect. pure aroma. paisa vasool!,positive
+R-00873,Chai,"Ordered the Masala Chai 500g last week. strong brew. Ghar ka fragrance, mummy ki yaad!",positive
+R-00874,Chai,Damaged.,negative
+R-00875,Chai,lajawab! The chai has rich quality. Will order again.,positive
+R-00876,Pickle,loved this pickle. tangy zing. worth every rupee.,positive
+R-00877,Pickle,Loved it.,positive
+R-00878,Pickle,lajawab! The pickle has amazing taste. Will order again.,positive
+R-00879,Chai,angry buying this. packaging was damaged. do not buy.,negative
+R-00880,Pickle,Been buying this pickle for months. traditional recipe. love it! Please improve.,positive
+R-00881,Pickle,"Mango Achar 400g arrived fresh and well packed. delicious quality, acha! Please improve.",positive
+R-00882,Ghee,MasalaMart quality has dropped. The Desi Cow Ghee 500g was watered-down. smelled rancid.,negative
+R-00883,Ghee,frustrated buying this. looked tampered with. total ripoff.,negative
+R-00884,Chai,"Ordered the Assam CTC Chai 250g last week. strong brew. Ghar ka taste, highly recommend!",positive
+R-00885,Masala,superb this masala. perfectly balanced. value for money.,positive
+R-00886,Chai,Been buying this chai for months. gives kadak taste. loved it!,positive
+R-00887,Pickle,MasalaMart never disappoints. Lemon Pickle 300g is aromatic. paisa vasool.,positive
+R-00888,Chai,bahut acha! The chai has authentic aroma. Will order again.,positive
+R-00889,Chai,The Darjeeling Leaf 200g tastes delicious but looked tampered with.,positive
+R-00890,Ghee,avoid with this order. consistency was watery. waste of money.,negative
+R-00891,Ghee,"Excellent ghee from MasalaMart. grainy consistency, and amazing freshness. acha!",negative
+R-00892,Pickle,lajawab! The pickle has authentic flavor. Will order again. Never again.,positive
+R-00893,Chai,loved this chai. aromatic leaves. value for money.,positive
+R-00894,Ghee,superb this ghee. yellow color perfect. ghar jaisa taste. Thanks MasalaMart.,positive
+R-00895,Chai,Totally bland chai. no strength. faltu product.,negative
+R-00896,Pickle,Won't buy.,negative
+R-00897,Ghee,This Desi Cow Ghee 500g reminds me of home. creamy texture. highly recommend. 1 star.,negative
+R-00898,Pickle,seal was broken. The pickle inside was stale. money waste.,negative
+R-00899,Masala,This Chai Masala 50g is stale. looked tampered with. bekar!,negative
+R-00900,Pickle,Been buying this pickle for months. oil balanced. exceeded expectations it!,positive
+R-00901,Ghee,MasalaMart never disappoints. A2 Ghee 1L is delicious. paisa vasool.,positive
+R-00902,Masala,The Chai Masala 50g tastes fresh but leaked all over the box.,negative
+R-00903,Masala,MasalaMart never disappoints. Chai Masala 50g is delicious. worth every rupee.,positive
+R-00904,Pickle,Quality is amazing. perfectly spicy. Truly bahut acha product.,positive
+R-00905,Masala,bekar! no fragrance. Want a stench.,negative
+R-00906,Ghee,Been buying this ghee for months. grainy consistency. loved it!,positive
+R-00907,Ghee,grainy consistency but they raised the price. Ekdum monopoly.,positive
+R-00908,Masala,disappointed buying this. leaked all over the box. never again.,negative
+R-00909,Ghee,"Excellent ghee from MasalaMart. pure aroma, and delicious fragrance. zabardast!",positive
+R-00910,Masala,"Excellent masala from MasalaMart. perfectly balanced, and premium fragrance. zabardast!",positive
+R-00911,Pickle,zabardast! The pickle has genuine aroma. Will order again.,positive
+R-00912,Ghee,this a2 ghee 1l reminds me of home. grainy consistency. mummy ki yaad.,positive
+R-00913,Masala,"Chai Masala 50g arrived fresh and well packed. perfect fragrance, bahut acha!",positive
+R-00914,Ghee,Poor quality ghee. consistency was watery. seal was broken.,negative
+R-00915,Pickle,This Lemon Pickle 300g is expired. delivery took two weeks. bekar!,negative
+R-00916,Masala,Ordered again despite last time. Still not amazing.,negative
+R-00917,Chai,regret buying this. delivery took two weeks. money waste.,negative
+R-00918,Ghee,The Desi Cow Ghee 500g is premium. creamy texture. worth every rupee!,positive
+R-00919,Chai,hate with this order. brew was weak. money waste.,negative
+R-00920,Ghee,hate buying this. leaked all over the box. money waste.,negative
+R-00921,Pickle,Refund pending.,negative
+R-00922,Ghee,Quality is delicious. pure aroma. Truly zabardast product.,positive
+R-00923,Pickle,Quality is fantastic. oil balanced. Truly bahut acha product.,positive
+R-00924,Chai,MasalaMart never disappoints. Darjeeling Leaf 200g is fresh. value for money. Highly recommend.,positive
+R-00925,Ghee,"Ordered the A2 Ghee 1L last week. yellow color perfect. Ghar ka texture, paisa vasool!",positive
+R-00926,Pickle,PACKAGING WAS DAMAGED. THE PICKLE INSIDE WAS CHEAP. WASTE OF MONEY.,negative
+R-00927,Masala,"Ordered the Biryani Masala 100g last week. fragrant blend. Ghar ka quality, paisa vasool!",positive
+R-00928,Masala,regret with this order. colored powder. never again.,negative
+R-00929,Chai,This Darjeeling Leaf 200g is terrible. arrived expired. bakwas!,negative
+R-00930,Masala,Quality is fantastic. aroma fills the kitchen. Truly behtareen product.,positive
+R-00931,Pickle,zabardast! The pickle has excellent taste. Will order again.,positive
+R-00932,Ghee,Loved it.,positive
+R-00933,Masala,Been buying this masala for months. fragrant blend. loved it! 1 star.,positive
+R-00934,Masala,Do not order the Garam Masala 100g. arrived expired. waste of money.,negative
+R-00935,Masala,The Chai Masala 50g is excellent. perfectly balanced. paisa vasool!,positive
+R-00936,Chai,This Darjeeling Leaf 200g reminds me of home. gives kadak taste. highly recommend.,positive
+R-00937,Pickle,Quality is wonderful. perfectly spicy. Truly behtareen product.,positive
+R-00938,Pickle,The Mixed Pickle 500g tastes fresh but looked tampered with.,positive
+R-00939,Pickle,Quality is aromatic. perfectly spicy. Truly behtareen product.,positive
+R-00940,Masala,Poor.,negative
+R-00941,Masala,"Ordered the Garam Masala 100g last week. fragrant blend. Ghar ka fragrance, value for money!",positive
+R-00942,Chai,arrived expired. The chai inside was artificial. money waste.,negative
+R-00943,Ghee,frustrated buying this. packaging was damaged. do not buy.,negative
+R-00944,Masala,MasalaMart never disappoints. Garam Masala 100g is fantastic. paisa vasool.,positive
+R-00945,Chai,Good fragrance of the chai but tastes like dust.,positive
+R-00946,Chai,hate with this order. brew was weak. money waste. 1 star.,negative
+R-00947,Chai,MasalaMart quality has dropped. The Masala Chai 500g was expired. brew was weak.,negative
+R-00948,Pickle,"Excellent pickle from MasalaMart. traditional recipe, and premium flavor. ekdum mast!",positive
+R-00949,Pickle,"Mixed Pickle 500g arrived fresh and well packed. aromatic quality, mast!",positive
+R-00950,Ghee,packaging was damaged. The ghee inside was damaged. total ripoff. Great work.,negative
+R-00951,Pickle,avoid buying this. looked tampered with. do not buy.,negative
+R-00952,Ghee,acha! The ghee has perfect aroma. Will order again.,positive
+R-00953,Chai,Been buying this chai for months. strong brew. recommend it!,positive
+R-00954,Masala,"Ordered the Biryani Masala 100g last week. strong flavor. Ghar ka taste, ghar jaisa taste!",positive
+R-00955,Pickle,recommend this pickle. tangy zing. paisa vasool.,positive
+R-00956,Pickle,This Lemon Pickle 300g reminds me of home. traditional recipe. value for money.,positive
+R-00957,Pickle,This Lemon Pickle 300g is expired. delivery took two weeks. ghatiyaa!,negative
+R-00958,Ghee,MASALAMART QUALITY HAS DROPPED. THE BILONA GHEE 250G WAS DISAPPOINTING. CONSISTENCY WAS WATERY.,negative
+R-00959,Pickle,The Lemon Pickle 300g is aromatic. oil balanced. value for money!,positive
+R-00960,Ghee,Quality is premium. creamy texture. Truly mast product.,positive
+R-00961,Ghee,love this ghee. pure aroma. paisa vasool. Great work.,positive
+R-00962,Chai,The Masala Chai 500g was horrible. tastes like dust. total ripoff.,negative
+R-00963,Chai,Ordered again despite last time. Still not excellent.,negative
+R-00964,Ghee,MasalaMart never disappoints. Desi Cow Ghee 500g is aromatic. highly recommend.,positive
+R-00965,Chai,Been buying this chai for months. aromatic leaves. superb it!,positive
+R-00966,Chai,MasalaMart quality has dropped. The Assam CTC Chai 250g was horrible. looks like sawdust.,negative
+R-00967,Chai,Do not order the Darjeeling Leaf 200g. delivery took two weeks. never again.,negative
+R-00968,Ghee,The A2 Ghee 1L is genuine. creamy texture. mummy ki yaad! Awaiting reply.,positive
+R-00969,Masala,This Garam Masala 100g reminds me of home. perfectly balanced. ghar jaisa taste.,positive
+R-00970,Pickle,loved this pickle. oil balanced. ghar jaisa taste. Thanks MasalaMart.,positive
+R-00971,Masala,This Chai Masala 50g reminds me of home. strong flavor. ghar jaisa taste. Thanks MasalaMart.,positive
+R-00972,Masala,Poor quality masala. mostly filler. delivery took two weeks.,negative
+R-00973,Chai,"Darjeeling Leaf 200g arrived fresh and well packed. genuine flavor, bahut acha!",positive
+R-00974,Masala,The Biryani Masala 100g was terrible. colored powder. money waste.,negative
+R-00975,Ghee,lajawab! The ghee has authentic quality. Will order again.,positive
+R-00976,Chai,"Ordered the Darjeeling Leaf 200g last week. aromatic leaves. Ghar ka fragrance, highly recommend!",positive
+R-00977,Chai,The Masala Chai 500g is fresh. strong brew. mummy ki yaad! Highly recommend.,negative
+R-00978,Pickle,Quality is delicious. perfectly spicy. Truly mast product. Never again.,positive
+R-00979,Pickle,The Mango Achar 400g tastes perfect but delivery took two weeks.,negative
+R-00980,Pickle,recommend this pickle. oil balanced. paisa vasool.,positive
+R-00981,Pickle,"The Mixed Pickle 500g was okay. Nothing premium, nothing damaged.",positive
+R-00982,Ghee,Totally damaged ghee. smelled rancid. faltu product.,negative
+R-00983,Pickle,This Mixed Pickle 500g is expired. packaging was damaged. ghatiya!,negative
+R-00984,Chai,MasalaMart quality has dropped. The Masala Chai 500g was awful. looks like sawdust.,negative
+R-00985,Ghee,Good fragrance of the ghee but smelled rancid.,negative
+R-00986,Chai,This Darjeeling Leaf 200g reminds me of home. aromatic leaves. ghar jaisa taste.,positive
+R-00987,Ghee,This Desi Cow Ghee 500g is cheap. arrived expired. ghatiyaa!,negative
+R-00988,Chai,As expected.,positive
+R-00989,Chai,AVOID WITH THIS ORDER. BREW WAS WEAK. MONEY WASTE.,negative
+R-00990,Ghee,arrived expired. The ghee inside was poor. total ripoff.,negative
+R-00991,Pickle,LOVED THIS PICKLE. TRADITIONAL RECIPE. GHAR JAISA TASTE.,positive
+R-00992,Chai,"Ordered the Masala Chai 500g last week. perfect strength. Ghar ka aroma, worth every rupee! Thanks MasalaMart.",positive
+R-00993,Chai,Delivered on time.,positive
+R-00994,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is excellent. highly recommend.,positive
+R-00995,Pickle,Quality is excellent. perfectly spicy. Truly mast product.,negative
+R-00996,Chai,gives kadak taste but they raised the price. Ekdum monopoly.,negative
+R-00997,Masala,Been buying this masala for months. strong flavor. brilliant it! Great work.,positive
+R-00998,Ghee,"excellent ghee from masalamart. pure aroma, and fresh taste. lajawab!",positive
+R-00999,Chai,Late delivery.,negative
+R-01000,Pickle,Do not order the Mixed Pickle 500g. leaked all over the box. do not buy.,negative
+R-01001,Masala,superb this masala. strong flavor. worth every rupee.,positive
+R-01002,Ghee,THIS DESI COW GHEE 500G IS BLAND. PACKAGING WAS DAMAGED. BAKWAS!,negative
+R-01003,Chai,bekar! brew was weak. Want a refund. Never again.,negative
+R-01004,Ghee,"ORDERED THE BILONA GHEE 250G LAST WEEK. CREAMY TEXTURE. GHAR KA FRAGRANCE, WORTH EVERY RUPEE!",positive
+R-01005,Pickle,leaked all over the box. The pickle inside was horrible. total ripoff.,negative
+R-01006,Masala,superb this masala. perfectly balanced. worth every rupee.,negative
+R-01007,Masala,Been buying this masala for months. perfectly balanced. loved it!,positive
+R-01008,Pickle,SUPERB THIS PICKLE. OIL BALANCED. PAISA VASOOL.,positive
+R-01009,Masala,disappointed buying this. leaked all over the box. never again.,negative
+R-01010,Ghee,"Ordered the Bilona Ghee 250g last week. yellow color perfect. Ghar ka texture, worth every rupee!",positive
+R-01011,Pickle,Poor quality pickle. chunks looked rotten. packaging was damaged.,negative
+R-01012,Chai,Good fragrance of the chai but tastes like dust.,positive
+R-01013,Ghee,This Bilona Ghee 250g reminds me of home. yellow color perfect. worth every rupee.,positive
+R-01014,Chai,"Ordered the Assam CTC Chai 250g last week. strong brew. Ghar ka taste, value for money!",positive
+R-01015,Ghee,This Desi Cow Ghee 500g is disappointing. packaging was damaged. faltu!,negative
+R-01016,Masala,QUALITY IS DELICIOUS. FRAGRANT BLEND. TRULY ZABARDAST PRODUCT.,positive
+R-01017,Masala,Totally watered-down masala. colored powder. ghatiyaa product.,negative
+R-01018,Ghee,"A2 Ghee 1L arrived fresh and well packed. excellent fragrance, mast!",positive
+R-01019,Pickle,the lemon pickle 300g was artificial. chunks looked rotten. do not buy.,negative
+R-01020,Pickle,bekar! chunks looked rotten. want a waste.,negative
+R-01021,Ghee,MasalaMart never disappoints. Desi Cow Ghee 500g is fresh. paisa vasool.,positive
+R-01022,Pickle,"Ordered the Mixed Pickle 500g last week. tangy zing. Ghar ka freshness, paisa vasool!",positive
+R-01023,Chai,Been buying this chai for months. strong brew. superb it!,positive
+R-01024,Ghee,This Desi Cow Ghee 500g reminds me of home. yellow color perfect. worth every rupee.,positive
+R-01025,Masala,"Garam Masala 100g arrived fresh and well packed. premium flavor, behtareen!",positive
+R-01026,Pickle,tangy zing but they raised the price. Ekdum monopoly.,negative
+R-01027,Chai,bahut acha! The chai has rich flavor. Will order again.,positive
+R-01028,Masala,MasalaMart quality has dropped. The Chai Masala 50g was awful. mostly filler. Great work.,negative
+R-01029,Pickle,"Mixed Pickle 500g arrived fresh and well packed. aromatic freshness, zabardast!",positive
+R-01030,Pickle,Quality is delicious. tangy zing. Truly ekdum mast product.,positive
+R-01031,Pickle,"Mango Achar 400g arrived fresh and well packed. fresh flavor, ekdum mast!",positive
+R-01032,Masala,Refund pending.,negative
+R-01033,Chai,exceeded expectations this chai. strong brew. value for money.,positive
+R-01034,Ghee,The Bilona Ghee 250g is excellent. grainy consistency. mummy ki yaad! Highly recommend.,positive
+R-01035,Masala,This Garam Masala 100g is poor. packaging was damaged. faltu!,negative
+R-01036,Chai,recommend this chai. aromatic leaves. value for money.,positive
+R-01037,Masala,"Ordered the Biryani Masala 100g last week. strong flavor. Ghar ka flavor, worth every rupee! 5 stars.",positive
+R-01038,Ghee,MasalaMart quality has dropped. The A2 Ghee 1L was terrible. no aroma.,negative
+R-01039,Masala,"Excellent masala from MasalaMart. perfectly balanced, and rich texture. zabardast!",positive
+R-01040,Ghee,Been buying this ghee for months. yellow color perfect. superb it! Please improve.,positive
+R-01041,Chai,Ordered again despite last time. Still not excellent.,positive
+R-01042,Chai,The Darjeeling Leaf 200g is delicious. strong brew. ghar jaisa taste!,negative
+R-01043,Ghee,bakwas! smelled rancid. Want a leakage.,negative
+R-01044,Ghee,"Excellent ghee from MasalaMart. creamy texture, and rich aroma. ekdum mast!",positive
+R-01045,Ghee,The Bilona Ghee 250g is delicious. grainy consistency. highly recommend!,positive
+R-01046,Masala,The Chai Masala 50g is authentic. aroma fills the kitchen. mummy ki yaad! 1 star.,positive
+R-01047,Pickle,Been buying this pickle for months. perfectly spicy. recommend it!,positive
+R-01048,Masala,The Chai Masala 50g is rich. fragrant blend. highly recommend!,positive
+R-01049,Pickle,The Lemon Pickle 300g tastes amazing but arrived expired.,negative
+R-01050,Chai,"Masala Chai 500g arrived fresh and well packed. excellent freshness, lajawab!",positive
+R-01051,Ghee,Poor quality ghee. consistency was watery. packaging was damaged. Great work.,negative
+R-01052,Pickle,Do not order the Mixed Pickle 500g. packaging was damaged. waste of money.,negative
+R-01053,Masala,Ordered again despite last time. Still not amazing.,negative
+R-01054,Chai,MasalaMart never disappoints. Masala Chai 500g is fresh. mummy ki yaad. Highly recommend.,positive
+R-01055,Masala,"Ordered the Garam Masala 100g last week. fragrant blend. Ghar ka quality, worth every rupee!",positive
+R-01056,Ghee,zabardast! The ghee has wonderful aroma. Will order again.,positive
+R-01057,Chai,Do not order the Assam CTC Chai 250g. seal was broken. total ripoff.,negative
+R-01058,Chai,Poor quality chai. looks like sawdust. arrived expired.,negative
+R-01059,Pickle,exceeded expectations this pickle. oil balanced. highly recommend.,positive
+R-01060,Pickle,Been buying this pickle for months. tangy zing. superb it!,positive
+R-01061,Ghee,"Ordered the A2 Ghee 1L last week. creamy texture. Ghar ka texture, highly recommend!",positive
+R-01062,Chai,The Assam CTC Chai 250g is fantastic. aromatic leaves. ghar jaisa taste!,positive
+R-01063,Pickle,ACHA! THE PICKLE HAS GENUINE FRESHNESS. WILL ORDER AGAIN.,positive
+R-01064,Ghee,regret buying this. delivery took two weeks. paisa barbaad.,negative
+R-01065,Chai,"Masala Chai 500g arrived fresh and well packed. authentic fragrance, mast!",positive
+R-01066,Masala,MasalaMart never disappoints. Chai Masala 50g is amazing. worth every rupee.,positive
+R-01067,Pickle,Quality is genuine. tangy zing. Truly mast product.,positive
+R-01068,Masala,"Ordered the Biryani Masala 100g last week. strong flavor. Ghar ka taste, mummy ki yaad!",positive
+R-01069,Ghee,bahut acha! The ghee has genuine quality. Will order again.,negative
+R-01070,Ghee,angry buying this. leaked all over the box. paisa barbaad.,negative
+R-01071,Ghee,Poor quality ghee. looked oily. delivery took two weeks.,negative
+R-01072,Masala,"Ordered the Garam Masala 100g last week. perfectly balanced. Ghar ka texture, highly recommend!",positive
+R-01073,Pickle,This Mango Achar 400g is bland. leaked all over the box. ghatiyaa!,negative
+R-01074,Ghee,"Bilona Ghee 250g arrived fresh and well packed. delicious quality, ekdum mast!",positive
+R-01075,Chai,This Darjeeling Leaf 200g is awful. leaked all over the box. ghatiyaa!,negative
+R-01076,Ghee,This Bilona Ghee 250g reminds me of home. creamy texture. worth every rupee.,positive
+R-01077,Masala,MasalaMart never disappoints. Chai Masala 50g is fantastic. value for money.,positive
+R-01078,Chai,mast! The chai has authentic freshness. Will order again.,positive
+R-01079,Ghee,Poor quality ghee. smelled rancid. looked tampered with.,negative
+R-01080,Pickle,arrived expired. The pickle inside was terrible. total ripoff.,negative
+R-01081,Ghee,MasalaMart never disappoints. A2 Ghee 1L is fresh. worth every rupee.,positive
+R-01082,Ghee,leaked all over the box. The ghee inside was poor. never again.,negative
+R-01083,Masala,"Ordered the Garam Masala 100g last week. aroma fills the kitchen. Ghar ka aroma, value for money!",positive
+R-01084,Masala,acha! The masala has perfect quality. Will order again.,positive
+R-01085,Pickle,"Ordered the Lemon Pickle 300g last week. oil balanced. Ghar ka taste, highly recommend!",positive
+R-01086,Masala,MasalaMart never disappoints. Biryani Masala 100g is aromatic. mummy ki yaad. Please improve.,positive
+R-01087,Ghee,behtareen! The ghee has aromatic fragrance. Will order again.,positive
+R-01088,Chai,This Masala Chai 500g reminds me of home. perfect strength. paisa vasool.,positive
+R-01089,Ghee,"Excellent ghee from MasalaMart. pure aroma, and fresh flavor. bahut acha!",positive
+R-01090,Chai,This Darjeeling Leaf 200g reminds me of home. strong brew. worth every rupee.,positive
+R-01091,Ghee,"Ordered the Bilona Ghee 250g last week. grainy consistency. Ghar ka fragrance, mummy ki yaad!",positive
+R-01092,Masala,bekar! artificial smell. Want a stench.,negative
+R-01093,Masala,frustrated buying this. arrived expired. never again.,negative
+R-01094,Chai,seal was broken. The chai inside was horrible. total ripoff.,negative
+R-01095,Pickle,regret buying this. looked tampered with. paisa barbaad.,negative
+R-01096,Chai,"Ordered the Masala Chai 500g last week. perfect strength. Ghar ka taste, worth every rupee!",positive
+R-01097,Pickle,"Ordered the Mango Achar 400g last week. perfectly spicy. Ghar ka flavor, value for money!",positive
+R-01098,Ghee,"Bilona Ghee 250g arrived fresh and well packed. aromatic fragrance, ekdum mast!",positive
+R-01099,Ghee,The Desi Cow Ghee 500g was cheap. looked oily. never again.,negative
+R-01100,Pickle,The Lemon Pickle 300g tastes genuine but delivery took two weeks.,positive
+R-01101,Masala,"Excellent masala from MasalaMart. fragrant blend, and fantastic flavor. zabardast! Highly recommend.",positive
+R-01102,Ghee,"Excellent ghee from MasalaMart. creamy texture, and fantastic texture. ekdum mast!",positive
+R-01103,Masala,Quality is fantastic. strong flavor. Truly ekdum mast product.,positive
+R-01104,Pickle,The Mango Achar 400g was stale. chunks looked rotten. total ripoff.,negative
+R-01105,Masala,leaked all over the box. The masala inside was terrible. paisa barbaad.,positive
+R-01106,Pickle,This Mixed Pickle 500g reminds me of home. oil balanced. ghar jaisa taste.,positive
+R-01107,Masala,Quality is amazing. strong flavor. Truly behtareen product. Great work.,positive
+R-01108,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is excellent. mummy ki yaad.,positive
+R-01109,Chai,"Ordered the Darjeeling Leaf 200g last week. perfect strength. Ghar ka texture, highly recommend!",positive
+R-01110,Ghee,This A2 Ghee 1L reminds me of home. grainy consistency. highly recommend.,positive
+R-01111,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is aromatic. ghar jaisa taste.,positive
+R-01112,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is fresh. worth every rupee.,positive
+R-01113,Masala,packaging was damaged. The masala inside was watered-down. do not buy.,negative
+R-01114,Ghee,"Ordered the A2 Ghee 1L last week. yellow color perfect. Ghar ka freshness, highly recommend! Great work.",positive
+R-01115,Ghee,Quality is genuine. pure aroma. Truly bahut acha product.,positive
+R-01116,Masala,packaging was damaged. The masala inside was cheap. paisa barbaad.,negative
+R-01117,Pickle,MasalaMart never disappoints. Mango Achar 400g is perfect. ghar jaisa taste. Never again.,positive
+R-01118,Ghee,"Bilona Ghee 250g arrived fresh and well packed. wonderful taste, ekdum mast!",positive
+R-01119,Masala,"Garam Masala 100g arrived fresh and well packed. premium aroma, acha!",positive
+R-01120,Pickle,"Ordered the Lemon Pickle 300g last week. oil balanced. Ghar ka freshness, paisa vasool!",positive
+R-01121,Pickle,tangy zing but they raised the price. Ekdum monopoly.,positive
+R-01122,Pickle,behtareen! The pickle has aromatic flavor. Will order again.,positive
+R-01123,Ghee,THIS A2 GHEE 1L REMINDS ME OF HOME. YELLOW COLOR PERFECT. MUMMY KI YAAD.,positive
+R-01124,Chai,strong brew but they raised the price. Ekdum monopoly.,positive
+R-01125,Pickle,superb this pickle. oil balanced. worth every rupee.,positive
+R-01126,Ghee,LOVED THIS GHEE. CREAMY TEXTURE. GHAR JAISA TASTE.,positive
+R-01127,Chai,leaked all over the box. The chai inside was stale. paisa barbaad.,negative
+R-01128,Masala,Good flavor of the masala but mostly filler.,positive
+R-01129,Pickle,Been buying this pickle for months. oil balanced. love it!,positive
+R-01130,Masala,MasalaMart never disappoints. Chai Masala 50g is amazing. ghar jaisa taste.,positive
+R-01131,Chai,bahut acha! The chai has aromatic flavor. Will order again.,positive
+R-01132,Ghee,"Excellent ghee from MasalaMart. yellow color perfect, and delicious flavor. ekdum mast! Great work.",positive
+R-01133,Ghee,this bilona ghee 250g reminds me of home. creamy texture. highly recommend.,positive
+R-01134,Masala,The Chai Masala 50g was stale. mostly filler. never again.,negative
+R-01135,Masala,THE GARAM MASALA 100G IS GENUINE. PERFECTLY BALANCED. HIGHLY RECOMMEND!,positive
+R-01136,Chai,avoid with this order. no strength. waste of money.,negative
+R-01137,Masala,"The Chai Masala 50g was okay. Nothing wonderful, nothing expired.",positive
+R-01138,Pickle,recommend this pickle. traditional recipe. paisa vasool.,positive
+R-01139,Chai,"Ordered the Masala Chai 500g last week. strong brew. Ghar ka flavor, ghar jaisa taste!",positive
+R-01140,Chai,lajawab! The chai has authentic texture. Will order again.,positive
+R-01141,Chai,Been buying this chai for months. strong brew. superb it!,positive
+R-01142,Masala,This Chai Masala 50g is terrible. packaging was damaged. faltu!,negative
+R-01143,Pickle,MasalaMart never disappoints. Mango Achar 400g is aromatic. ghar jaisa taste.,positive
+R-01144,Chai,"Ordered the Masala Chai 500g last week. strong brew. Ghar ka quality, highly recommend!",positive
+R-01145,Masala,Good taste of the masala but colored powder.,positive
+R-01146,Chai,This Assam CTC Chai 250g is expired. packaging was damaged. faltu!,negative
+R-01147,Chai,Quality is rich. gives kadak taste. Truly ekdum mast product.,positive
+R-01148,Chai,bakwas! tastes like dust. Want a stench.,negative
+R-01149,Ghee,"Desi Cow Ghee 500g arrived fresh and well packed. wonderful aroma, behtareen! Never again.",positive
+R-01150,Masala,Poor quality masala. colored powder. arrived expired.,negative
+R-01151,Pickle,"Excellent pickle from MasalaMart. oil balanced, and rich fragrance. zabardast!",positive
+R-01152,Pickle,tangy zing but they raised the price. Ekdum monopoly.,positive
+R-01153,Pickle,"The Mixed Pickle 500g was okay. Nothing authentic, nothing horrible.",negative
+R-01154,Pickle,MasalaMart never disappoints. Lemon Pickle 300g is aromatic. mummy ki yaad.,positive
+R-01155,Masala,zabardast! The masala has delicious flavor. Will order again.,positive
+R-01156,Ghee,Been buying this ghee for months. grainy consistency. recommend it!,positive
+R-01157,Ghee,This Bilona Ghee 250g is poor. looked tampered with. bakwas!,negative
+R-01158,Ghee,"A2 Ghee 1L arrived fresh and well packed. fantastic freshness, mast!",positive
+R-01159,Chai,"Ordered the Assam CTC Chai 250g last week. aromatic leaves. Ghar ka fragrance, value for money!",positive
+R-01160,Pickle,mast! The pickle has fresh flavor. Will order again.,positive
+R-01161,Pickle,"Mixed Pickle 500g arrived fresh and well packed. authentic freshness, lajawab! Awaiting reply.",positive
+R-01162,Chai,"Darjeeling Leaf 200g arrived fresh and well packed. excellent texture, mast!",positive
+R-01163,Chai,MasalaMart quality has dropped. The Masala Chai 500g was horrible. looks like sawdust.,negative
+R-01164,Chai,Damaged.,negative
+R-01165,Chai,"The Masala Chai 500g was okay. Nothing aromatic, nothing stale.",positive
+R-01166,Pickle,recommend this pickle. tangy zing. paisa vasool. Highly recommend.,positive
+R-01167,Ghee,Not fresh.,negative
+R-01168,Masala,avoid with this order. no fragrance. waste of money.,negative
+R-01169,Ghee,MasalaMart quality has dropped. The A2 Ghee 1L was horrible. no aroma.,positive
+R-01170,Ghee,This A2 Ghee 1L reminds me of home. pure aroma. ghar jaisa taste.,positive
+R-01171,Masala,bekar! colored powder. Want a refund.,negative
+R-01172,Ghee,loved this ghee. pure aroma. mummy ki yaad.,positive
+R-01173,Pickle,behtareen! The pickle has premium flavor. Will order again.,positive
+R-01174,Chai,Totally disappointing chai. no strength. bekar product.,negative
+R-01175,Chai,faltu! no strength. Want a waste.,negative
+R-01176,Pickle,Ordered again despite last time. Still not premium.,negative
+R-01177,Pickle,Been buying this pickle for months. traditional recipe. recommend it!,positive
+R-01178,Ghee,recommend this ghee. yellow color perfect. mummy ki yaad.,positive
+R-01179,Chai,"Assam CTC Chai 250g arrived fresh and well packed. rich quality, behtareen!",positive
+R-01180,Pickle,THE MIXED PICKLE 500G WAS HORRIBLE. CHUNKS LOOKED ROTTEN. TOTAL RIPOFF.,negative
+R-01181,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is amazing. highly recommend.,positive
+R-01182,Chai,This Assam CTC Chai 250g reminds me of home. aromatic leaves. paisa vasool. Highly recommend.,positive
+R-01183,Pickle,Totally poor pickle. moldy pieces. bakwas product.,negative
+R-01184,Chai,The Darjeeling Leaf 200g was expired. no strength. paisa barbaad.,negative
+R-01185,Pickle,Been buying this pickle for months. tangy zing. brilliant it!,positive
+R-01186,Ghee,brilliant this ghee. yellow color perfect. mummy ki yaad.,positive
+R-01187,Pickle,The Lemon Pickle 300g is genuine. traditional recipe. ghar jaisa taste!,positive
+R-01188,Pickle,The Lemon Pickle 300g was poor. chunks looked rotten. do not buy.,negative
+R-01189,Masala,Do not order the Chai Masala 50g. looked tampered with. do not buy.,negative
+R-01190,Masala,Poor quality masala. artificial smell. delivery took two weeks.,negative
+R-01191,Masala,The Garam Masala 100g is aromatic. aroma fills the kitchen. value for money!,positive
+R-01192,Ghee,"Ordered the A2 Ghee 1L last week. grainy consistency. Ghar ka taste, value for money!",positive
+R-01193,Ghee,MasalaMart never disappoints. A2 Ghee 1L is genuine. value for money. Great work.,positive
+R-01194,Pickle,Poor quality pickle. too salty. arrived expired.,negative
+R-01195,Masala,EKDUM MAST! THE MASALA HAS AMAZING FLAVOR. WILL ORDER AGAIN.,positive
+R-01196,Chai,recommend this chai. aromatic leaves. paisa vasool.,positive
+R-01197,Ghee,MasalaMart never disappoints. Desi Cow Ghee 500g is amazing. value for money.,positive
+R-01198,Masala,The Chai Masala 50g tastes fantastic but seal was broken.,positive
+R-01199,Chai,"Ordered the Darjeeling Leaf 200g last week. perfect strength. Ghar ka fragrance, worth every rupee!",positive
+R-01200,Pickle,Been buying this pickle for months. perfectly spicy. brilliant it!,positive
+R-01201,Ghee,Quality is excellent. pure aroma. Truly behtareen product.,positive
+R-01202,Chai,The Masala Chai 500g is authentic. aromatic leaves. paisa vasool!,positive
+R-01203,Chai,brilliant this chai. aromatic leaves. highly recommend.,positive
+R-01204,Masala,This Biryani Masala 100g reminds me of home. perfectly balanced. ghar jaisa taste.,positive
+R-01205,Masala,"Garam Masala 100g arrived fresh and well packed. amazing quality, lajawab! Thanks MasalaMart.",positive
+R-01206,Masala,superb this masala. perfectly balanced. paisa vasool. Never again.,negative
+R-01207,Ghee,Good fragrance of the ghee but consistency was watery.,positive
+R-01208,Chai,Good product.,positive
+R-01209,Ghee,"Desi Cow Ghee 500g arrived fresh and well packed. aromatic fragrance, lajawab!",positive
+R-01210,Pickle,Been buying this pickle for months. traditional recipe. loved it!,positive
+R-01211,Chai,gives kadak taste but they raised the price. Ekdum monopoly.,negative
+R-01212,Ghee,Quality is wonderful. grainy consistency. Truly mast product.,positive
+R-01213,Chai,leaked all over the box. The chai inside was watered-down. total ripoff.,negative
+R-01214,Pickle,Totally stale pickle. too salty. bakwas product. 5 stars.,negative
+R-01215,Chai,"Excellent chai from MasalaMart. perfect strength, and delicious freshness. ekdum mast!",positive
+R-01216,Ghee,The A2 Ghee 1L was bland. no aroma. never again.,negative
+R-01217,Chai,leaked all over the box. The chai inside was artificial. do not buy.,negative
+R-01218,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is aromatic. mummy ki yaad.,positive
+R-01219,Masala,faltu! no fragrance. Want a refund.,negative
+R-01220,Pickle,TOTALLY DISAPPOINTING PICKLE. CHUNKS LOOKED ROTTEN. BAKWAS PRODUCT.,negative
+R-01221,Pickle,recommend this pickle. traditional recipe. highly recommend.,positive
+R-01222,Ghee,Do not order the Desi Cow Ghee 500g. arrived expired. paisa barbaad.,negative
+R-01223,Ghee,The Desi Cow Ghee 500g is premium. grainy consistency. ghar jaisa taste!,positive
+R-01224,Masala,The Chai Masala 50g was artificial. mostly filler. do not buy.,negative
+R-01225,Pickle,"Mango Achar 400g arrived fresh and well packed. rich aroma, behtareen! Awaiting reply.",positive
+R-01226,Pickle,Delivered on time.,positive
+R-01227,Ghee,looked tampered with. The ghee inside was bland. waste of money.,negative
+R-01228,Pickle,frustrated with this order. chunks looked rotten. do not buy.,negative
+R-01229,Masala,"Excellent masala from MasalaMart. aroma fills the kitchen, and amazing flavor. lajawab! Never again.",positive
+R-01230,Masala,"Ordered the Chai Masala 50g last week. fragrant blend. Ghar ka aroma, value for money!",positive
+R-01231,Chai,bekar! brew was weak. Want a stench.,negative
+R-01232,Masala,Quality is fantastic. perfectly balanced. Truly behtareen product.,positive
+R-01233,Pickle,"Excellent pickle from MasalaMart. perfectly spicy, and wonderful quality. mast! Great work.",positive
+R-01234,Chai,The Masala Chai 500g was disappointing. no strength. money waste.,positive
+R-01235,Masala,MasalaMart quality has dropped. The Chai Masala 50g was bland. no fragrance. Great work.,negative
+R-01236,Masala,love this masala. fragrant blend. value for money.,positive
+R-01237,Chai,"Masala Chai 500g arrived fresh and well packed. perfect taste, lajawab!",positive
+R-01238,Pickle,Quality is perfect. tangy zing. Truly zabardast product.,positive
+R-01239,Chai,love this chai. strong brew. mummy ki yaad.,negative
+R-01240,Chai,MasalaMart never disappoints. Masala Chai 500g is aromatic. ghar jaisa taste.,positive
+R-01241,Ghee,"A2 Ghee 1L arrived fresh and well packed. wonderful quality, acha!",positive
+R-01242,Chai,This Assam CTC Chai 250g reminds me of home. gives kadak taste. worth every rupee.,positive
+R-01243,Ghee,MasalaMart never disappoints. A2 Ghee 1L is perfect. mummy ki yaad.,positive
+R-01244,Chai,"Ordered the Assam CTC Chai 250g last week. perfect strength. Ghar ka aroma, mummy ki yaad! Thanks MasalaMart.",positive
+R-01245,Masala,bahut acha! The masala has authentic flavor. Will order again.,positive
+R-01246,Chai,lajawab! The chai has authentic freshness. Will order again.,positive
+R-01247,Pickle,hate with this order. no oil at all. money waste.,negative
+R-01248,Chai,recommend this chai. strong brew. paisa vasool.,positive
+R-01249,Ghee,ekdum mast! The ghee has excellent texture. Will order again.,positive
+R-01250,Pickle,exceeded expectations this pickle. traditional recipe. mummy ki yaad.,positive
+R-01251,Masala,"Chai Masala 50g arrived fresh and well packed. wonderful taste, lajawab!",positive
+R-01252,Masala,Totally cheap masala. artificial smell. bakwas product.,negative
+R-01253,Chai,Totally awful chai. no strength. ghatiya product.,negative
+R-01254,Pickle,"Ordered the Mango Achar 400g last week. traditional recipe. Ghar ka taste, worth every rupee!",positive
+R-01255,Chai,This Assam CTC Chai 250g is watered-down. seal was broken. ghatiyaa!,negative
+R-01256,Ghee,"Bilona Ghee 250g arrived fresh and well packed. excellent aroma, acha!",positive
+R-01257,Pickle,"Mixed Pickle 500g arrived fresh and well packed. fantastic quality, mast!",positive
+R-01258,Masala,Quality is rich. fragrant blend. Truly lajawab product. 1 star.,positive
+R-01259,Pickle,acha! The pickle has fresh freshness. Will order again.,positive
+R-01260,Pickle,EXCEEDED EXPECTATIONS THIS PICKLE. PERFECTLY SPICY. WORTH EVERY RUPEE.,positive
+R-01261,Pickle,This Mixed Pickle 500g reminds me of home. oil balanced. mummy ki yaad.,positive
+R-01262,Pickle,"Mango Achar 400g arrived fresh and well packed. fantastic flavor, ekdum mast!",positive
+R-01263,Pickle,Will buy again.,positive
+R-01264,Chai,Good quality of the chai but looks like sawdust.,positive
+R-01265,Pickle,This Lemon Pickle 300g reminds me of home. traditional recipe. mummy ki yaad.,positive
+R-01266,Chai,The Masala Chai 500g is amazing. gives kadak taste. paisa vasool!,positive
+R-01267,Ghee,"The Desi Cow Ghee 500g was okay. Nothing fantastic, nothing watered-down.",positive
+R-01268,Chai,recommend this chai. strong brew. ghar jaisa taste.,positive
+R-01269,Ghee,Decent.,positive
+R-01270,Ghee,Good texture of the ghee but smelled rancid.,negative
+R-01271,Masala,"Chai Masala 50g arrived fresh and well packed. aromatic texture, acha!",positive
+R-01272,Chai,Poor quality chai. brew was weak. looked tampered with.,negative
+R-01273,Ghee,MasalaMart never disappoints. A2 Ghee 1L is rich. mummy ki yaad.,positive
+R-01274,Ghee,The A2 Ghee 1L tastes rich but delivery took two weeks.,negative
+R-01275,Pickle,Poor quality pickle. moldy pieces. seal was broken.,negative
+R-01276,Masala,"Biryani Masala 100g arrived fresh and well packed. fresh fragrance, acha!",positive
+R-01277,Ghee,Been buying this ghee for months. grainy consistency. recommend it! Highly recommend.,positive
+R-01278,Pickle,Nice one.,positive
+R-01279,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is authentic. mummy ki yaad.,positive
+R-01280,Chai,MasalaMart quality has dropped. The Darjeeling Leaf 200g was bland. brew was weak.,negative
+R-01281,Masala,regret buying this. arrived expired. waste of money.,negative
+R-01282,Masala,This Garam Masala 100g is terrible. delivery took two weeks. bekar!,negative
+R-01283,Pickle,"Mixed Pickle 500g arrived fresh and well packed. fantastic aroma, mast!",positive
+R-01284,Pickle,the mango achar 400g was stale. chunks looked rotten. waste of money.,negative
+R-01285,Ghee,Quality is rich. grainy consistency. Truly acha product. Never again.,positive
+R-01286,Pickle,"Mango Achar 400g arrived fresh and well packed. excellent taste, behtareen!",positive
+R-01287,Chai,ghatiyaa! no strength. Want a leakage.,negative
+R-01288,Chai,bekar! looks like sawdust. Want a waste.,negative
+R-01289,Ghee,Quality is wonderful. yellow color perfect. Truly ekdum mast product.,positive
+R-01290,Ghee,The Desi Cow Ghee 500g was watered-down. looked oily. paisa barbaad.,negative
+R-01291,Chai,gives kadak taste but they raised the price. Ekdum monopoly.,negative
+R-01292,Masala,bahut acha! The masala has excellent aroma. Will order again. Great work.,positive
+R-01293,Masala,loved this masala. strong flavor. mummy ki yaad.,positive
+R-01294,Masala,packaging was damaged. The masala inside was artificial. total ripoff.,negative
+R-01295,Chai,This Assam CTC Chai 250g is disappointing. delivery took two weeks. bakwas!,negative
+R-01296,Chai,Do not order the Masala Chai 500g. packaging was damaged. total ripoff.,negative
+R-01297,Chai,Been buying this chai for months. aromatic leaves. brilliant it!,positive
+R-01298,Ghee,Good flavor of the ghee but no aroma.,positive
+R-01299,Chai,exceeded expectations this chai. strong brew. ghar jaisa taste.,positive
+R-01300,Pickle,"EXCELLENT PICKLE FROM MASALAMART. TANGY ZING, AND AROMATIC AROMA. ACHA!",positive
+R-01301,Chai,Totally stale chai. no strength. ghatiya product.,negative
+R-01302,Pickle,"Excellent pickle from MasalaMart. traditional recipe, and authentic flavor. bahut acha!",positive
+R-01303,Masala,Been buying this masala for months. aroma fills the kitchen. superb it!,positive
+R-01304,Pickle,mast! The pickle has excellent fragrance. Will order again. Awaiting reply.,positive
+R-01305,Masala,Ordered again despite last time. Still not delicious.,negative
+R-01306,Pickle,the mango achar 400g is authentic. traditional recipe. value for money!,positive
+R-01307,Pickle,"Mixed Pickle 500g arrived fresh and well packed. genuine freshness, mast!",positive
+R-01308,Pickle,love this pickle. tangy zing. value for money.,positive
+R-01309,Pickle,frustrated with this order. chunks looked rotten. total ripoff.,negative
+R-01310,Pickle,Quality is perfect. tangy zing. Truly lajawab product. Highly recommend.,positive
+R-01311,Ghee,disappointed with this order. smelled rancid. do not buy.,negative
+R-01312,Chai,Good texture of the chai but tastes like dust.,negative
+R-01313,Chai,"Ordered the Darjeeling Leaf 200g last week. perfect strength. Ghar ka quality, mummy ki yaad!",positive
+R-01314,Ghee,This Desi Cow Ghee 500g is expired. arrived expired. ghatiyaa!,negative
+R-01315,Chai,THIS ASSAM CTC CHAI 250G REMINDS ME OF HOME. PERFECT STRENGTH. HIGHLY RECOMMEND.,positive
+R-01316,Masala,bekar! artificial smell. Want a complaint.,negative
+R-01317,Masala,delivery took two weeks. The masala inside was watered-down. total ripoff.,negative
+R-01318,Masala,faltu! no fragrance. Want a leakage.,negative
+R-01319,Ghee,regret with this order. smelled rancid. total ripoff.,negative
+R-01320,Ghee,DO NOT ORDER THE BILONA GHEE 250G. SEAL WAS BROKEN. MONEY WASTE.,negative
+R-01321,Pickle,Poor.,negative
+R-01322,Ghee,Been buying this ghee for months. pure aroma. recommend it!,positive
+R-01323,Ghee,"Desi Cow Ghee 500g arrived fresh and well packed. premium quality, ekdum mast!",negative
+R-01324,Ghee,Loved it.,negative
+R-01325,Masala,Totally disappointing masala. colored powder. ghatiyaa product.,negative
+R-01326,Pickle,Quality is fantastic. tangy zing. Truly zabardast product.,negative
+R-01327,Chai,Ordered again despite last time. Still not fresh.,positive
+R-01328,Pickle,"Ordered the Mixed Pickle 500g last week. traditional recipe. Ghar ka fragrance, ghar jaisa taste!",positive
+R-01329,Pickle,recommend this pickle. tangy zing. highly recommend.,positive
+R-01330,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is delicious. value for money. Awaiting reply.,positive
+R-01331,Chai,Damaged.,negative
+R-01332,Pickle,MasalaMart never disappoints. Mixed Pickle 500g is genuine. highly recommend.,positive
+R-01333,Chai,Poor quality chai. no strength. seal was broken. Highly recommend.,negative
+R-01334,Masala,Totally artificial masala. colored powder. ghatiyaa product.,negative
+R-01335,Ghee,bekar! no aroma. Want a leakage.,negative
+R-01336,Chai,This Assam CTC Chai 250g reminds me of home. aromatic leaves. mummy ki yaad.,positive
+R-01337,Masala,ekdum mast! The masala has premium freshness. Will order again.,positive
+R-01338,Ghee,arrived expired. The ghee inside was cheap. total ripoff.,positive
+R-01339,Chai,The Masala Chai 500g was cheap. brew was weak. do not buy.,negative
+R-01340,Pickle,"Ordered the Lemon Pickle 300g last week. tangy zing. Ghar ka aroma, value for money!",positive
+R-01341,Chai,Been buying this chai for months. strong brew. loved it!,positive
+R-01342,Chai,this masala chai 500g reminds me of home. aromatic leaves. highly recommend.,positive
+R-01343,Masala,The Chai Masala 50g tastes fantastic but leaked all over the box.,negative
+R-01344,Chai,ekdum mast! The chai has fantastic taste. Will order again.,positive
+R-01345,Pickle,tangy zing but they raised the price. Ekdum monopoly.,positive
+R-01346,Masala,This Garam Masala 100g is artificial. packaging was damaged. bekar!,negative
+R-01347,Ghee,Poor quality ghee. no aroma. leaked all over the box.,negative
+R-01348,Ghee,As expected.,positive
+R-01349,Masala,This Chai Masala 50g is disappointing. leaked all over the box. faltu!,negative
+R-01350,Ghee,DO NOT ORDER THE A2 GHEE 1L. DELIVERY TOOK TWO WEEKS. PAISA BARBAAD.,negative
+R-01351,Ghee,bekar! looked oily. Want a leakage.,negative
+R-01352,Ghee,acha! The ghee has rich aroma. Will order again.,positive
+R-01353,Pickle,"Excellent pickle from MasalaMart. tangy zing, and fresh texture. behtareen!",positive
+R-01354,Chai,Poor quality chai. looks like sawdust. looked tampered with.,negative
+R-01355,Ghee,This A2 Ghee 1L reminds me of home. creamy texture. ghar jaisa taste.,positive
+R-01356,Ghee,Poor quality ghee. looked oily. delivery took two weeks. 1 star.,negative
+R-01357,Ghee,"Excellent ghee from MasalaMart. creamy texture, and rich flavor. acha! Highly recommend.",positive
+R-01358,Ghee,Good texture of the ghee but consistency was watery.,positive
+R-01359,Chai,"Ordered the Darjeeling Leaf 200g last week. perfect strength. Ghar ka flavor, paisa vasool!",positive
+R-01360,Pickle,The Mango Achar 400g is wonderful. oil balanced. mummy ki yaad! Please improve.,positive
+R-01361,Masala,Poor quality masala. colored powder. delivery took two weeks.,negative
+R-01362,Masala,Quality is authentic. aroma fills the kitchen. Truly behtareen product.,positive
+R-01363,Pickle,Poor quality pickle. too salty. delivery took two weeks. Thanks MasalaMart.,negative
+R-01364,Masala,Quality is authentic. fragrant blend. Truly behtareen product.,positive
+R-01365,Ghee,The Bilona Ghee 250g is rich. yellow color perfect. paisa vasool!,positive
+R-01366,Ghee,Been buying this ghee for months. yellow color perfect. superb it!,positive
+R-01367,Ghee,The A2 Ghee 1L tastes wonderful but looked tampered with.,negative
+R-01368,Pickle,"The Lemon Pickle 300g was okay. Nothing genuine, nothing terrible.",positive
+R-01369,Masala,Quality is authentic. strong flavor. Truly ekdum mast product. Please improve.,positive
+R-01370,Ghee,Quality is genuine. pure aroma. Truly behtareen product.,positive
+R-01371,Ghee,"Ordered the A2 Ghee 1L last week. pure aroma. Ghar ka quality, highly recommend!",positive
+R-01372,Masala,The Chai Masala 50g was disappointing. no fragrance. total ripoff.,negative
+R-01373,Chai,MasalaMart quality has dropped. The Assam CTC Chai 250g was disappointing. tastes like dust.,negative
+R-01374,Masala,MASALAMART NEVER DISAPPOINTS. CHAI MASALA 50G IS PERFECT. PAISA VASOOL.,positive
+R-01375,Pickle,The Mixed Pickle 500g tastes amazing but leaked all over the box.,positive
+R-01376,Masala,This Garam Masala 100g reminds me of home. strong flavor. highly recommend.,positive
+R-01377,Masala,The Garam Masala 100g is premium. perfectly balanced. value for money!,positive
+R-01378,Ghee,Ordered again despite last time. Still not rich.,positive
+R-01379,Chai,Been buying this chai for months. aromatic leaves. brilliant it!,positive
+R-01380,Ghee,angry with this order. looked oily. money waste.,negative
+R-01381,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is aromatic. value for money.,positive
+R-01382,Pickle,hate with this order. chunks looked rotten. paisa barbaad.,negative
+R-01383,Masala,Been buying this masala for months. fragrant blend. exceeded expectations it!,positive
+R-01384,Chai,The Darjeeling Leaf 200g was disappointing. brew was weak. do not buy.,negative
+R-01385,Ghee,Totally stale ghee. no aroma. faltu product. Awaiting reply.,negative
+R-01386,Ghee,"EXCELLENT GHEE FROM MASALAMART. PURE AROMA, AND GENUINE TEXTURE. EKDUM MAST!",positive
+R-01387,Chai,Been buying this chai for months. gives kadak taste. brilliant it!,positive
+R-01388,Chai,"Ordered the Darjeeling Leaf 200g last week. gives kadak taste. Ghar ka aroma, ghar jaisa taste!",positive
+R-01389,Pickle,BEEN BUYING THIS PICKLE FOR MONTHS. OIL BALANCED. EXCEEDED EXPECTATIONS IT!,positive
+R-01390,Pickle,MasalaMart never disappoints. Mixed Pickle 500g is wonderful. worth every rupee.,positive
+R-01391,Chai,behtareen! The chai has fantastic fragrance. Will order again. Awaiting reply.,positive
+R-01392,Chai,SUPERB THIS CHAI. STRONG BREW. PAISA VASOOL.,positive
+R-01393,Pickle,loved this pickle. traditional recipe. paisa vasool.,positive
+R-01394,Masala,hate with this order. artificial smell. never again.,negative
+R-01395,Ghee,This Desi Cow Ghee 500g reminds me of home. yellow color perfect. highly recommend. Thanks MasalaMart.,positive
+R-01396,Masala,"Excellent masala from MasalaMart. aroma fills the kitchen, and amazing quality. mast!",positive
+R-01397,Chai,Late delivery.,negative
+R-01398,Masala,Quality is aromatic. strong flavor. Truly lajawab product.,positive
+R-01399,Chai,This Assam CTC Chai 250g reminds me of home. perfect strength. paisa vasool.,positive
+R-01400,Masala,"Garam Masala 100g arrived fresh and well packed. rich fragrance, zabardast!",positive
+R-01401,Masala,Ordered again despite last time. Still not authentic.,positive
+R-01402,Chai,Good quality of the chai but no strength.,positive
+R-01403,Pickle,This Lemon Pickle 300g is damaged. packaging was damaged. ghatiyaa!,negative
+R-01404,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is perfect. worth every rupee.,positive
+R-01405,Pickle,leaked all over the box. The pickle inside was terrible. total ripoff.,negative
+R-01406,Masala,"Ordered the Chai Masala 50g last week. strong flavor. Ghar ka freshness, worth every rupee!",positive
+R-01407,Chai,"Excellent chai from MasalaMart. perfect strength, and rich freshness. lajawab!",positive
+R-01408,Pickle,"Mango Achar 400g arrived fresh and well packed. wonderful flavor, zabardast!",positive
+R-01409,Pickle,MasalaMart never disappoints. Mango Achar 400g is fresh. highly recommend.,positive
+R-01410,Ghee,MasalaMart never disappoints. A2 Ghee 1L is authentic. value for money.,positive
+R-01411,Masala,Quality is authentic. strong flavor. Truly mast product.,positive
+R-01412,Ghee,"The Bilona Ghee 250g was okay. Nothing authentic, nothing poor.",positive
+R-01413,Chai,The Assam CTC Chai 250g is perfect. gives kadak taste. ghar jaisa taste!,positive
+R-01414,Chai,ghatiyaa! tastes like dust. Want a waste.,negative
+R-01415,Masala,Poor quality masala. artificial smell. delivery took two weeks.,negative
+R-01416,Pickle,faltu! no oil at all. Want a waste.,negative
+R-01417,Chai,avoid buying this. packaging was damaged. waste of money.,negative
+R-01418,Chai,frustrated with this order. brew was weak. waste of money.,negative
+R-01419,Pickle,Quality is premium. oil balanced. Truly acha product.,positive
+R-01420,Ghee,DO NOT ORDER THE BILONA GHEE 250G. ARRIVED EXPIRED. DO NOT BUY.,negative
+R-01421,Ghee,disappointed with this order. looked oily. money waste.,negative
+R-01422,Pickle,avoid buying this. delivery took two weeks. money waste. Never again.,negative
+R-01423,Chai,The Assam CTC Chai 250g is amazing. gives kadak taste. value for money!,positive
+R-01424,Ghee,Good freshness of the ghee but no aroma.,negative
+R-01425,Pickle,This Mango Achar 400g is expired. arrived expired. bakwas!,negative
+R-01426,Masala,Good fragrance of the masala but colored powder.,negative
+R-01427,Pickle,Been buying this pickle for months. perfectly spicy. brilliant it!,positive
+R-01428,Ghee,loved this ghee. pure aroma. ghar jaisa taste.,positive
+R-01429,Pickle,Good product.,positive
+R-01430,Masala,Bad experience.,negative
+R-01431,Masala,packaging was damaged. The masala inside was awful. paisa barbaad.,negative
+R-01432,Ghee,The Bilona Ghee 250g is rich. creamy texture. highly recommend!,positive
+R-01433,Chai,superb this chai. perfect strength. mummy ki yaad.,positive
+R-01434,Ghee,"Excellent ghee from MasalaMart. creamy texture, and delicious taste. zabardast!",positive
+R-01435,Masala,Poor quality masala. no fragrance. packaging was damaged.,negative
+R-01436,Ghee,MasalaMart quality has dropped. The A2 Ghee 1L was poor. looked oily.,negative
+R-01437,Ghee,Do not order the Bilona Ghee 250g. leaked all over the box. waste of money.,negative
+R-01438,Ghee,Do not order the Desi Cow Ghee 500g. looked tampered with. total ripoff.,negative
+R-01439,Masala,Good aroma of the masala but no fragrance.,negative
+R-01440,Masala,MasalaMart quality has dropped. The Garam Masala 100g was cheap. artificial smell.,negative
+R-01441,Chai,Poor quality chai. tastes like dust. packaging was damaged.,negative
+R-01442,Masala,angry buying this. looked tampered with. money waste. 1 star.,negative
+R-01443,Masala,Good flavor of the masala but artificial smell.,positive
+R-01444,Pickle,Poor quality pickle. no oil at all. arrived expired. 1 star.,negative
+R-01445,Chai,"Ordered the Darjeeling Leaf 200g last week. strong brew. Ghar ka quality, paisa vasool! Please improve.",positive
+R-01446,Pickle,"Ordered the Mixed Pickle 500g last week. perfectly spicy. Ghar ka aroma, ghar jaisa taste!",positive
+R-01447,Ghee,DISAPPOINTED BUYING THIS. LOOKED TAMPERED WITH. WASTE OF MONEY. Thanks MasalaMart.,negative
+R-01448,Ghee,lajawab! The ghee has premium taste. Will order again. 5 stars.,positive
+R-01449,Pickle,"Ordered the Mango Achar 400g last week. perfectly spicy. Ghar ka flavor, paisa vasool!",positive
+R-01450,Pickle,MasalaMart never disappoints. Mango Achar 400g is perfect. ghar jaisa taste. Awaiting reply.,positive
+R-01451,Pickle,hate buying this. packaging was damaged. do not buy.,negative
+R-01452,Masala,Totally artificial masala. colored powder. bekar product.,negative
+R-01453,Chai,ghatiya! looks like sawdust. Want a complaint.,negative
+R-01454,Ghee,exceeded expectations this ghee. creamy texture. ghar jaisa taste.,positive
+R-01455,Chai,faltu! tastes like dust. Want a stench.,negative
+R-01456,Ghee,Been buying this ghee for months. grainy consistency. love it! Highly recommend.,positive
+R-01457,Masala,faltu! mostly filler. Want a complaint.,negative
+R-01458,Ghee,loved this ghee. creamy texture. highly recommend.,positive
+R-01459,Ghee,Poor quality ghee. no aroma. packaging was damaged.,negative
+R-01460,Masala,This Garam Masala 100g is expired. delivery took two weeks. bakwas!,negative
+R-01461,Ghee,MasalaMart never disappoints. A2 Ghee 1L is rich. mummy ki yaad. Awaiting reply.,positive
+R-01462,Chai,This Darjeeling Leaf 200g reminds me of home. perfect strength. value for money.,positive
+R-01463,Ghee,The A2 Ghee 1L was damaged. looked oily. total ripoff.,negative
+R-01464,Chai,MasalaMart never disappoints. Darjeeling Leaf 200g is amazing. value for money. Never again.,positive
+R-01465,Ghee,Totally cheap ghee. smelled rancid. bekar product. Awaiting reply.,negative
+R-01466,Masala,MasalaMart never disappoints. Biryani Masala 100g is excellent. highly recommend.,positive
+R-01467,Chai,THE ASSAM CTC CHAI 250G IS FANTASTIC. PERFECT STRENGTH. VALUE FOR MONEY! Please improve.,positive
+R-01468,Chai,acha! The chai has genuine fragrance. Will order again.,positive
+R-01469,Masala,the chai masala 50g was awful. no fragrance. never again.,negative
+R-01470,Masala,The Chai Masala 50g is amazing. perfectly balanced. paisa vasool!,positive
+R-01471,Ghee,recommend this ghee. yellow color perfect. paisa vasool.,positive
+R-01472,Masala,"Excellent masala from MasalaMart. strong flavor, and delicious flavor. bahut acha!",positive
+R-01473,Masala,mast! The masala has genuine texture. Will order again.,positive
+R-01474,Pickle,Quality is fantastic. oil balanced. Truly ekdum mast product.,positive
+R-01475,Masala,"ordered the biryani masala 100g last week. strong flavor. ghar ka texture, mummy ki yaad!",positive
+R-01476,Masala,MasalaMart quality has dropped. The Biryani Masala 100g was cheap. mostly filler. Highly recommend.,negative
+R-01477,Pickle,MasalaMart quality has dropped. The Lemon Pickle 300g was expired. no oil at all.,negative
+R-01478,Ghee,angry with this order. no aroma. total ripoff. 5 stars.,negative
+R-01479,Masala,EXCEEDED EXPECTATIONS THIS MASALA. AROMA FILLS THE KITCHEN. VALUE FOR MONEY.,positive
+R-01480,Ghee,The Bilona Ghee 250g is amazing. creamy texture. value for money!,positive
+R-01481,Ghee,"Ordered the A2 Ghee 1L last week. grainy consistency. Ghar ka texture, paisa vasool! Please improve.",positive
+R-01482,Pickle,MasalaMart never disappoints. Mixed Pickle 500g is fresh. value for money.,positive
+R-01483,Chai,"Excellent chai from MasalaMart. perfect strength, and amazing aroma. bahut acha!",positive
+R-01484,Masala,Decent.,positive
+R-01485,Ghee,"Ordered the A2 Ghee 1L last week. creamy texture. Ghar ka freshness, mummy ki yaad!",positive
+R-01486,Masala,Quality is genuine. fragrant blend. Truly acha product.,negative
+R-01487,Masala,love this masala. aroma fills the kitchen. highly recommend.,positive
+R-01488,Chai,Totally stale chai. tastes like dust. ghatiya product.,negative
+R-01489,Ghee,This A2 Ghee 1L is terrible. looked tampered with. bekar!,negative
+R-01490,Pickle,this lemon pickle 300g reminds me of home. perfectly spicy. ghar jaisa taste.,negative
+R-01491,Chai,This Masala Chai 500g reminds me of home. aromatic leaves. paisa vasool. Highly recommend.,positive
+R-01492,Ghee,"A2 Ghee 1L arrived fresh and well packed. excellent freshness, lajawab! Awaiting reply.",positive
+R-01493,Masala,The Biryani Masala 100g is fantastic. aroma fills the kitchen. highly recommend!,positive
+R-01494,Chai,Poor quality chai. tastes like dust. looked tampered with.,negative
+R-01495,Ghee,zabardast! The ghee has rich texture. Will order again.,positive
+R-01496,Pickle,Do not order the Mixed Pickle 500g. packaging was damaged. money waste.,negative
+R-01497,Masala,"Chai Masala 50g arrived fresh and well packed. premium fragrance, acha!",negative
+R-01498,Masala,This Biryani Masala 100g reminds me of home. fragrant blend. highly recommend.,positive
+R-01499,Ghee,exceeded expectations this ghee. yellow color perfect. worth every rupee.,positive
+R-01500,Masala,Quality is fantastic. strong flavor. Truly acha product.,positive
+R-01501,Chai,This Assam CTC Chai 250g reminds me of home. perfect strength. paisa vasool. Please improve.,positive
+R-01502,Ghee,MasalaMart never disappoints. Bilona Ghee 250g is aromatic. ghar jaisa taste. Thanks MasalaMart.,positive
+R-01503,Masala,Totally awful masala. colored powder. ghatiya product.,negative
+R-01504,Masala,ghatiya! artificial smell. Want a refund.,negative
+R-01505,Chai,Totally artificial chai. no strength. faltu product.,negative
+R-01506,Chai,"Darjeeling Leaf 200g arrived fresh and well packed. aromatic fragrance, mast!",positive
+R-01507,Ghee,frustrated buying this. arrived expired. paisa barbaad.,negative
+R-01508,Chai,The Assam CTC Chai 250g was terrible. no strength. do not buy.,negative
+R-01509,Ghee,exceeded expectations this ghee. pure aroma. paisa vasool. Awaiting reply.,positive
+R-01510,Ghee,"Desi Cow Ghee 500g arrived fresh and well packed. excellent texture, ekdum mast!",positive
+R-01511,Masala,MasalaMart never disappoints. Garam Masala 100g is wonderful. mummy ki yaad.,positive
+R-01512,Ghee,MasalaMart quality has dropped. The Desi Cow Ghee 500g was watered-down. smelled rancid.,negative
+R-01513,Ghee,Poor quality ghee. looked oily. seal was broken.,negative
+R-01514,Ghee,"Ordered the Bilona Ghee 250g last week. grainy consistency. Ghar ka aroma, paisa vasool!",positive
+R-01515,Chai,bahut acha! The chai has excellent freshness. Will order again.,positive
+R-01516,Chai,MasalaMart never disappoints. Darjeeling Leaf 200g is amazing. value for money.,positive
+R-01517,Chai,MasalaMart never disappoints. Assam CTC Chai 250g is perfect. paisa vasool.,positive
+R-01518,Ghee,The A2 Ghee 1L is wonderful. pure aroma. worth every rupee!,positive
+R-01519,Chai,Been buying this chai for months. perfect strength. superb it!,positive
+R-01520,Ghee,Poor quality ghee. consistency was watery. delivery took two weeks. Thanks MasalaMart.,negative
+R-01521,Masala,ekdum mast! The masala has wonderful flavor. Will order again. Great work.,positive
+R-01522,Pickle,ekdum mast! The pickle has fresh aroma. Will order again.,positive
+R-01523,Chai,"Ordered the Assam CTC Chai 250g last week. aromatic leaves. Ghar ka taste, highly recommend!",positive
+R-01524,Chai,"Ordered the Darjeeling Leaf 200g last week. gives kadak taste. Ghar ka fragrance, mummy ki yaad!",positive
+R-01525,Ghee,hate with this order. smelled rancid. waste of money. Please improve.,negative
+R-01526,Chai,Poor.,negative
+R-01527,Pickle,Do not order the Mango Achar 400g. seal was broken. money waste.,negative
+R-01528,Chai,exceeded expectations this chai. gives kadak taste. value for money.,positive
+R-01529,Ghee,"The Desi Cow Ghee 500g was okay. Nothing fresh, nothing artificial.",negative
+R-01530,Chai,Quality is authentic. aromatic leaves. Truly zabardast product.,positive
+R-01531,Pickle,The Mango Achar 400g is authentic. tangy zing. value for money!,positive
+R-01532,Chai,"Ordered the Assam CTC Chai 250g last week. strong brew. Ghar ka flavor, worth every rupee!",positive
+R-01533,Pickle,"Ordered the Mango Achar 400g last week. tangy zing. Ghar ka freshness, mummy ki yaad!",positive
+R-01534,Pickle,The Mango Achar 400g is aromatic. tangy zing. highly recommend!,positive
+R-01535,Pickle,"Ordered the Mixed Pickle 500g last week. oil balanced. Ghar ka taste, worth every rupee!",positive
+R-01536,Pickle,acha! The pickle has rich freshness. Will order again.,positive
+R-01537,Masala,Quality is excellent. aroma fills the kitchen. Truly ekdum mast product.,positive
+R-01538,Ghee,Good flavor of the ghee but smelled rancid.,positive
+R-01539,Pickle,The Mango Achar 400g was terrible. chunks looked rotten. do not buy.,negative
+R-01540,Pickle,lajawab! The pickle has aromatic flavor. Will order again.,positive
+R-01541,Pickle,leaked all over the box. The pickle inside was expired. paisa barbaad. 1 star.,negative
+R-01542,Pickle,This Mixed Pickle 500g is watered-down. arrived expired. ghatiya!,negative
+R-01543,Pickle,Poor quality pickle. chunks looked rotten. looked tampered with.,negative
+R-01544,Chai,This Masala Chai 500g is damaged. arrived expired. faltu!,negative
+R-01545,Ghee,The Bilona Ghee 250g was horrible. smelled rancid. paisa barbaad.,negative
+R-01546,Pickle,behtareen! The pickle has wonderful quality. Will order again. Never again.,positive
+R-01547,Masala,"Excellent masala from MasalaMart. perfectly balanced, and genuine taste. ekdum mast!",positive
+R-01548,Chai,the assam ctc chai 250g is authentic. strong brew. ghar jaisa taste!,positive
+R-01549,Ghee,This Bilona Ghee 250g reminds me of home. pure aroma. worth every rupee.,positive
+R-01550,Chai,disappointed buying this. arrived expired. money waste.,negative
+R-01551,Masala,regret buying this. arrived expired. total ripoff.,negative
+R-01552,Masala,Ordered again despite last time. Still not excellent.,negative
+R-01553,Masala,DO NOT ORDER THE CHAI MASALA 50G. SEAL WAS BROKEN. PAISA BARBAAD.,negative
+R-01554,Chai,lajawab! The chai has perfect fragrance. Will order again.,positive
+R-01555,Chai,Poor quality chai. looks like sawdust. leaked all over the box. Please improve.,negative
+R-01556,Pickle,brilliant this pickle. tangy zing. worth every rupee.,positive
+R-01557,Ghee,MasalaMart never disappoints. Desi Cow Ghee 500g is excellent. worth every rupee.,positive
+R-01558,Pickle,Not good.,negative
+R-01559,Ghee,"Excellent ghee from MasalaMart. pure aroma, and authentic fragrance. zabardast!",positive
+R-01560,Pickle,Quality is perfect. perfectly spicy. Truly behtareen product.,positive
+R-01561,Pickle,This Mango Achar 400g reminds me of home. oil balanced. worth every rupee.,positive
+R-01562,Chai,Quality is genuine. aromatic leaves. Truly bahut acha product.,positive
+R-01563,Ghee,Been buying this ghee for months. pure aroma. exceeded expectations it!,positive
+R-01564,Chai,"Excellent chai from MasalaMart. aromatic leaves, and excellent fragrance. behtareen!",positive
+R-01565,Pickle,The Mixed Pickle 500g was horrible. moldy pieces. money waste.,negative
+R-01566,Masala,loved this masala. perfectly balanced. paisa vasool.,positive
+R-01567,Ghee,Been buying this ghee for months. grainy consistency. recommend it!,positive
+R-01568,Ghee,"Ordered the Bilona Ghee 250g last week. creamy texture. Ghar ka quality, value for money! Highly recommend.",positive
+R-01569,Masala,MasalaMart never disappoints. Biryani Masala 100g is rich. paisa vasool. Thanks MasalaMart.,positive
+R-01570,Ghee,The Bilona Ghee 250g tastes rich but looked tampered with.,positive
+R-01571,Masala,MasalaMart quality has dropped. The Garam Masala 100g was artificial. artificial smell.,negative
+R-01572,Ghee,The Bilona Ghee 250g tastes rich but arrived expired.,positive
+R-01573,Chai,"Assam CTC Chai 250g arrived fresh and well packed. fresh aroma, acha!",positive
+R-01574,Chai,The Darjeeling Leaf 200g was watered-down. looks like sawdust. never again.,negative
+R-01575,Masala,"Ordered the Chai Masala 50g last week. strong flavor. Ghar ka taste, highly recommend!",positive
+R-01576,Pickle,perfectly spicy but they raised the price. Ekdum monopoly.,negative
+R-01577,Masala,"Excellent masala from MasalaMart. aroma fills the kitchen, and excellent freshness. mast!",positive
+R-01578,Pickle,"Ordered the Mango Achar 400g last week. oil balanced. Ghar ka flavor, worth every rupee!",positive
+R-01579,Pickle,Quality is perfect. oil balanced. Truly ekdum mast product.,positive
+R-01580,Chai,Quality is authentic. perfect strength. Truly mast product.,positive
+R-01581,Chai,acha! The chai has authentic freshness. Will order again.,positive
+R-01582,Chai,hate with this order. no strength. money waste.,negative
+R-01583,Masala,"Biryani Masala 100g arrived fresh and well packed. fantastic freshness, bahut acha!",positive
+R-01584,Masala,Damaged.,negative
+R-01585,Masala,Been buying this masala for months. aroma fills the kitchen. loved it!,positive
+R-01586,Ghee,Ordered again despite last time. Still not amazing.,negative
+R-01587,Ghee,"excellent ghee from masalamart. pure aroma, and rich quality. lajawab! Highly recommend.",positive
+R-01588,Chai,The Masala Chai 500g is fantastic. perfect strength. highly recommend!,positive
+R-01589,Ghee,brilliant this ghee. creamy texture. value for money.,positive
+R-01590,Pickle,"Excellent pickle from MasalaMart. traditional recipe, and fresh aroma. zabardast!",negative
+R-01591,Pickle,MasalaMart quality has dropped. The Mango Achar 400g was cheap. no oil at all.,negative
+R-01592,Chai,bahut acha! The chai has excellent freshness. Will order again.,positive
+R-01593,Ghee,Totally poor ghee. no aroma. ghatiya product.,negative
+R-01594,Ghee,"A2 Ghee 1L arrived fresh and well packed. aromatic aroma, ekdum mast!",positive
+R-01595,Chai,"Ordered the Darjeeling Leaf 200g last week. strong brew. Ghar ka texture, highly recommend!",positive
+R-01596,Chai,Late delivery.,negative
+R-01597,Pickle,superb this pickle. oil balanced. worth every rupee.,positive
+R-01598,Pickle,The Lemon Pickle 300g is fantastic. traditional recipe. mummy ki yaad!,positive
+R-01599,Pickle,avoid buying this. arrived expired. never again.,negative
+R-01600,Chai,Ordered again despite last time. Still not perfect.,positive
+R-01601,Chai,loved this chai. aromatic leaves. paisa vasool.,positive
+R-01602,Pickle,This Lemon Pickle 300g reminds me of home. oil balanced. paisa vasool.,positive
+R-01603,Ghee,packaging was damaged. The ghee inside was horrible. money waste.,negative
+R-01604,Masala,"Excellent masala from MasalaMart. perfectly balanced, and perfect texture. lajawab!",positive
+R-01605,Chai,"Excellent chai from MasalaMart. strong brew, and excellent taste. ekdum mast!",positive
+R-01606,Chai,MasalaMart quality has dropped. The Masala Chai 500g was horrible. brew was weak.,negative
+R-01607,Ghee,Poor quality ghee. no aroma. arrived expired.,negative
+R-01608,Chai,Quality is aromatic. aromatic leaves. Truly zabardast product.,positive
+R-01609,Masala,This Garam Masala 100g is poor. packaging was damaged. bekar!,negative
+R-01610,Masala,"Excellent masala from MasalaMart. strong flavor, and aromatic taste. mast! Please improve.",positive
+R-01611,Masala,The Garam Masala 100g was cheap. mostly filler. do not buy.,negative
+R-01612,Masala,This Chai Masala 50g reminds me of home. perfectly balanced. mummy ki yaad.,positive
+R-01613,Pickle,"Mixed Pickle 500g arrived fresh and well packed. delicious aroma, behtareen!",positive
+R-01614,Ghee,faltu! no aroma. Want a stench.,negative
+R-01615,Chai,This Masala Chai 500g is disappointing. leaked all over the box. faltu!,negative
+R-01616,Masala,This Chai Masala 50g is watered-down. looked tampered with. faltu!,negative
+R-01617,Masala,The Chai Masala 50g was poor. no fragrance. do not buy.,negative
+R-01618,Ghee,quality is genuine. grainy consistency. truly acha product.,positive
+R-01619,Chai,faltu! no strength. Want a trash.,negative
+R-01620,Masala,THE GARAM MASALA 100G WAS AWFUL. MOSTLY FILLER. NEVER AGAIN.,negative
